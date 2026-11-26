@@ -1,0 +1,408 @@
+{
+  "dailyChallenges": [
+    {
+      "id": "dc-01",
+      "question": "Which planet in our solar system rotates so slowly backwards that one sidereal rotation takes longer than its entire orbit around the Sun?",
+      "options": ["Mercury", "Venus", "Mars", "Uranus"],
+      "correctIndex": 1,
+      "explanation": "Venus takes about 243 Earth days to spin once on its axis (in retrograde, opposite most planets), while completing an orbit around the Sun in just 225 Earth days.",
+      "source": "NASA Science — Venus Planetary Facts",
+      "category": "space-mysteries"
+    },
+    {
+      "id": "dc-02",
+      "question": "Why does a mirror appear to swap left and right, yet never flips top and bottom?",
+      "options": [
+        "Gravity bends vertical light rays back in place",
+        "Glass coatings polarize horizontal light waves",
+        "Mirrors reverse front-to-back, and we mentally rotate ourselves sideways",
+        "Human retinas invert horizontal symmetry automatically"
+      ],
+      "correctIndex": 2,
+      "explanation": "A flat mirror reverses depth (front-to-back along the axis perpendicular to the mirror). Our brains imagine stepping around horizontally into the reflection's shoes, creating the illusion of left-right reversal.",
+      "source": "Exploratorium / Richard Feynman — Mirror Symmetry",
+      "category": "brain-teasers"
+    },
+    {
+      "id": "dc-03",
+      "question": "Of the following everyday foods, which one does NOT qualify as a true berry in botany?",
+      "options": ["Banana", "Tomato", "Strawberry", "Kiwi"],
+      "correctIndex": 2,
+      "explanation": "In botany, bananas, tomatoes, and kiwis grow from a single flower with one ovary and internal seeds—making them true berries. Strawberries grow from a flower with many ovaries and wear their achenes on the outside.",
+      "source": "Encyclopaedia Britannica — Berry (Botanical Definition)",
+      "category": "strange-but-true"
+    },
+    {
+      "id": "dc-04",
+      "question": "Roughly how many random people do you need in a room before the odds exceed 50% that at least two share the same birthday?",
+      "options": ["23 people", "55 people", "120 people", "183 people"],
+      "correctIndex": 0,
+      "explanation": "With 23 people, there are (23 × 22) / 2 = 253 distinct pairs checking for a match—pushing the probability of at least one shared birthday to 50.73%.",
+      "source": "Encyclopaedia Britannica — The Birthday Problem",
+      "category": "brain-teasers"
+    },
+    {
+      "id": "dc-05",
+      "question": "How does the transparent human cornea get the oxygen it needs to stay alive without red blood vessels?",
+      "options": [
+        "Through microscopic white lymphatic tubes",
+        "Directly from the air dissolved in the tear film",
+        "Via tiny bone marrow channels around the eye socket",
+        "It uses anaerobic fermentation exclusively"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because blood vessels would cloud vision, the outer cornea absorbs oxygen straight from the air dissolved into your tears, while deeper layers receive nutrients from the aqueous humor.",
+      "source": "American Academy of Ophthalmology",
+      "category": "human-body-secrets"
+    },
+    {
+      "id": "dc-06",
+      "question": "Which statement about Cleopatra VII's place in history is actually true?",
+      "options": [
+        "She supervised the restoration of the newly built Great Pyramid",
+        "She lived closer in time to the 1969 Moon landing than to the Great Pyramid's construction",
+        "She ruled several centuries after the fall of the Aztec Empire",
+        "She reigned at the same time as Julius Caesar and Leonardo da Vinci"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Great Pyramid of Giza was built around 2560 BCE, roughly 2,530 years before Cleopatra's death in 30 BCE—whereas Apollo 11 landed on the Moon just 1,999 years after her.",
+      "source": "Encyclopaedia Britannica — Cleopatra & Pyramids of Giza",
+      "category": "a-tiny-history-lesson"
+    },
+    {
+      "id": "dc-07",
+      "question": "What happens to an octopus's main systemic heart when it swims rapidly by jet propulsion?",
+      "options": [
+        "It beats twice as fast to turbocharge its tentacles",
+        "It pauses temporarily while swimming",
+        "It splits into four auxiliary chambers",
+        "It reverses blood flow back toward the mantle"
+      ],
+      "correctIndex": 1,
+      "explanation": "An octopus has two gill hearts and one systemic heart. When it swims by jet propulsion, the systemic heart temporarily stops beating—one reason octopuses prefer crawling.",
+      "source": "Natural History Museum (London)",
+      "category": "animal-kingdom"
+    },
+    {
+      "id": "dc-08",
+      "question": "What gives freshly soaked earth its distinctive 'smell of rain' (petrichor) that human noses detect at parts per trillion?",
+      "options": [
+        "Vaporized ozone trapped inside quartz pebbles",
+        "Geosmin released by harmless Streptomyces soil bacteria alongside plant oils",
+        "Liquid nitrogen freezing inside falling raindrops",
+        "Pollen fermented inside storm cloud updrafts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Raindrops release trapped aerosols containing accumulated plant oils and geosmin, an earthy organic compound produced by Streptomyces bacteria in soil.",
+      "source": "Smithsonian Magazine / CSIRO",
+      "category": "everyday-science"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-daily-mix",
+      "slug": "daily-curiosity-mix",
+      "title": "Today's Wonder Dispatch",
+      "subtitle": "Five swift questions across animals, cosmos, history, and hidden everyday physics.",
+      "estimatedMinutes": 3,
+      "badgeTitle": "Daily Alchemist",
+      "questions": [
+        {
+          "id": "q-dm-1",
+          "question": "What color is an octopus's blood, and which metal powers its oxygen transport?",
+          "options": [
+            "Red, powered by iron-based hemoglobin",
+            "Pale blue, powered by copper-based hemocyanin",
+            "Emerald green, powered by magnesium",
+            "Clear, containing no oxygen-binding proteins"
+          ],
+          "correctIndex": 1,
+          "explanation": "Octopuses rely on copper-rich hemocyanin rather than iron-based hemoglobin, turning oxygenated blood pale blue and working efficiently in cold ocean water.",
+          "source": "Natural History Museum (London)",
+          "category": "animal-kingdom"
+        },
+        {
+          "id": "q-dm-2",
+          "question": "Roughly how much does an average fair-weather cumulus cloud weigh?",
+          "options": [
+            "About 50 kilograms—like a suitcase",
+            "About 5 metric tons—like one elephant",
+            "About 500 metric tons—around 100 elephants",
+            "Zero grams, because water vapor has no mass"
+          ],
+          "correctIndex": 2,
+          "explanation": "A 1 km³ cumulus cloud holds about 0.5 grams of water droplets per cubic meter—adding up to 500,000 kilograms, kept aloft by warm rising air.",
+          "source": "U.S. Geological Survey (USGS)",
+          "category": "everyday-science"
+        },
+        {
+          "id": "q-dm-3",
+          "question": "Which European university had already been teaching for over three centuries when the Aztec Triple Alliance formed in 1428?",
+          "options": [
+            "University of Edinburgh",
+            "University of Oxford",
+            "Trinity College Dublin",
+            "Uppsala University"
+          ],
+          "correctIndex": 1,
+          "explanation": "Teaching at Oxford began by at least 1096 CE—more than 330 years before the Aztec Triple Alliance formed in 1428 CE.",
+          "source": "University of Oxford Archives",
+          "category": "a-tiny-history-lesson"
+        },
+        {
+          "id": "q-dm-4",
+          "question": "What distinctive geometric storm sits permanently over Saturn's north pole?",
+          "options": [
+            "A square vortex",
+            "A six-sided hexagon",
+            "An equilateral triangle",
+            "A nine-pointed star"
+          ],
+          "correctIndex": 1,
+          "explanation": "First seen by Voyager and mapped closely by Cassini, Saturn's north polar hexagon is a 29,000-km-wide standing jet-stream wave.",
+          "source": "NASA Science — Cassini Mission",
+          "category": "space-mysteries"
+        },
+        {
+          "id": "q-dm-5",
+          "question": "Why are antique medieval cathedral stained-glass panes often thicker near the bottom?",
+          "options": [
+            "Glass slowly flows downhill like thick honey over centuries",
+            "Glaziers deliberately set the thicker blown edge at the bottom for stability",
+            "Acid rain wore away only the upper portion of the panes",
+            "Thermal expansion stretches glass vertically each summer"
+          ],
+          "correctIndex": 1,
+          "explanation": "Glass is an amorphous solid that does not sag perceptibly at room temperature; medieval crown and cylinder glass sheets were naturally uneven, and glaziers mounted heavier edges downward.",
+          "source": "Corning Museum of Glass / Scientific American",
+          "category": "strange-but-true"
+        }
+      ]
+    },
+    {
+      "id": "quiz-cosmic",
+      "slug": "cosmic-mysteries-quiz",
+      "title": "Celestial & Cosmic Oddities",
+      "subtitle": "Test your intuition on retrograde planets, collapsed stars, and Voyager's interstellar disc.",
+      "estimatedMinutes": 3,
+      "badgeTitle": "Observatory Fellow",
+      "questions": [
+        {
+          "id": "q-cm-1",
+          "question": "Which sounds and music travel aboard NASA's Voyager Golden Record?",
+          "options": [
+            "Only binary radio pulses and Bach violin concertos",
+            "Greetings in 55 languages, whale songs, natural Earth sounds, and diverse world music",
+            "Recordings of Apollo astronauts reading Shakespeare",
+            "Morse code translations of the Periodic Table"
+          ],
+          "correctIndex": 1,
+          "explanation": "Curated by Carl Sagan's committee in 1977, the 12-inch gold-plated copper record preserves 55 spoken languages, humpback whale songs, Earth sounds, 115 images, and global music.",
+          "source": "NASA Jet Propulsion Laboratory",
+          "category": "space-mysteries"
+        },
+        {
+          "id": "q-cm-2",
+          "question": "On Venus, in which direction does the Sun rise?",
+          "options": [
+            "In the east, just like Earth",
+            "In the west, because Venus spins backwards (retrograde)",
+            "Directly overhead at the equator without moving",
+            "In the north due to a 90-degree tilt"
+          ],
+          "correctIndex": 1,
+          "explanation": "Because Venus rotates in the opposite direction of most planets, an observer beneath its cloud deck would see the Sun rise in the west and set in the east.",
+          "source": "NASA Science — Venus Facts",
+          "category": "space-mysteries"
+        },
+        {
+          "id": "q-cm-3",
+          "question": "If you scooped a sugar-cube-sized sample from a neutron star, roughly how much would it weigh on Earth?",
+          "options": [
+            "About 10 kilograms",
+            "About 50 metric tons",
+            "Roughly 400 million to 1 billion metric tons",
+            "Less than a feather due to zero-point magnetism"
+          ],
+          "correctIndex": 2,
+          "explanation": "Supernova collapse crushes protons and electrons into tightly packed neutrons, making one cubic centimeter weigh hundreds of millions to a billion metric tons.",
+          "source": "NASA Goddard Space Flight Center",
+          "category": "space-mysteries"
+        },
+        {
+          "id": "q-cm-4",
+          "question": "If the Moon vanished tomorrow, what would happen to Earth's ocean tides?",
+          "options": [
+            "Tides would stop completely overnight",
+            "Tides would shrink substantially, leaving smaller tides driven by the Sun",
+            "Tides would triple in height due to Earth's spin",
+            "Oceans would freeze instantly at the equator"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Moon accounts for roughly two-thirds of Earth's tidal pull; without it, the Sun would still create weaker solar tides (~1/3 current strength), while Earth's axial tilt would lose stability over millions of years.",
+          "source": "NASA Science — Earth's Moon",
+          "category": "what-if"
+        },
+        {
+          "id": "q-cm-5",
+          "question": "How fast does Earth's surface spin eastward at the equator?",
+          "options": [
+            "About 160 km/h",
+            "About 500 km/h",
+            "About 1,670 km/h (over 1,000 mph)",
+            "About 45,000 km/h"
+          ],
+          "correctIndex": 2,
+          "explanation": "Earth's circumference (~40,075 km) divided by roughly 24 hours yields an equatorial rotation speed around 1,670 km/h—faster than the speed of sound in air.",
+          "source": "Smithsonian National Air and Space Museum",
+          "category": "what-if"
+        }
+      ]
+    },
+    {
+      "id": "quiz-natural-world",
+      "slug": "natural-world-quiz",
+      "title": "Creatures & Botanical Marvels",
+      "subtitle": "From cube-making wombats to face-spotting bees and radioactive fruit.",
+      "estimatedMinutes": 3,
+      "badgeTitle": "Naturalist Laureate",
+      "questions": [
+        {
+          "id": "q-nw-1",
+          "question": "How do wombats manage to produce cube-shaped feces?",
+          "options": [
+            "They sculpt them manually with flat front claws",
+            "Square pelvic bones press the droppings flat",
+            "Alternating stiff and flexible intestinal wall bands mold drying matter into edges",
+            "Eucalyptus oils crystallize into cubic shells in cold air"
+          ],
+          "correctIndex": 2,
+          "explanation": "A 2021 Soft Matter study revealed two stiff and two flexible regions in the final stretch of the wombat's intestine shape drying feces into cubes during muscle contractions.",
+          "source": "Soft Matter (Royal Society of Chemistry)",
+          "category": "animal-kingdom"
+        },
+        {
+          "id": "q-nw-2",
+          "question": "What makes honeybees' recognition of human faces so remarkable to neuroscientists?",
+          "options": [
+            "Bees only recognize bright red lipstick outlines",
+            "They process spatial relationships between facial features with ~1 million neurons",
+            "Bees detect human body heat signatures rather than vision",
+            "Only queen bees possess eyes capable of resolving faces"
+          ],
+          "correctIndex": 1,
+          "explanation": "Experiments published in the Journal of Experimental Biology showed honeybees learn configural relationships (distances between eyes, nose, and mouth) despite tiny insect brains.",
+          "source": "Journal of Experimental Biology",
+          "category": "animal-kingdom"
+        },
+        {
+          "id": "q-nw-3",
+          "question": "Why are adult flamingos bright pink or coral instead of gray like their chicks?",
+          "options": [
+            "Ultraviolet sunlight tans white keratin feathers pink",
+            "Carotenoid pigments in brine shrimp and blue-green algae color growing feathers",
+            "Saltwater minerals rust iron deposits in their plumage",
+            "Stress hormones tint feathers pink during mating season"
+          ],
+          "correctIndex": 1,
+          "explanation": "Flamingos hatch gray or white and gradually gain pink plumage as liver enzymes convert carotenoid pigments from their diet into feather pigments.",
+          "source": "Encyclopaedia Britannica — Flamingo",
+          "category": "animal-kingdom"
+        },
+        {
+          "id": "q-nw-4",
+          "question": "Why do health physicists occasionally refer to a 'Banana Equivalent Dose'?",
+          "options": [
+            "Bananas naturally contain tiny traces of radioactive potassium-40",
+            "Banana peels reflect ultraviolet sunlight like solar panels",
+            "Bananas generate mild static electricity when peeled quickly",
+            "Banana ripening releases measurable microwave waves"
+          ],
+          "correctIndex": 0,
+          "explanation": "Potassium is vital to human health, and ~0.0117% of natural potassium is potassium-40—giving a single banana an utterly harmless ~0.1 microsievert dose.",
+          "source": "U.S. Environmental Protection Agency (EPA)",
+          "category": "everyday-science"
+        },
+        {
+          "id": "q-nw-5",
+          "question": "Roughly what share of flowering plant species rely at least partly on animal pollinators (mostly insects)?",
+          "options": ["About 15%", "About 35%", "About 75%", "Less than 5%"],
+          "correctIndex": 2,
+          "explanation": "According to the UN FAO and Smithsonian Institution, roughly 75% of flowering plants and about 35% of global crop production depend partly on animal pollination, led by insects.",
+          "source": "Smithsonian Institution / FAO",
+          "category": "what-if"
+        }
+      ]
+    },
+    {
+      "id": "quiz-history-mind",
+      "slug": "history-and-mind-quiz",
+      "title": "Strange History & Human Mind",
+      "subtitle": "Unpack knocker-uppers, Roman concrete, the Doorway Effect, and human anatomy secrets.",
+      "estimatedMinutes": 3,
+      "badgeTitle": "Chronicle Keeper",
+      "questions": [
+        {
+          "id": "q-hm-1",
+          "question": "What did a Victorian 'knocker-upper' do for a living in British industrial towns?",
+          "options": [
+            "Collected late-night theater tickets",
+            "Tapped bedroom windows with long bamboo rods or pea-shooters to wake workers",
+            "Inspected brick chimneys for structural cracks",
+            "Delivered warm loaves before bakeries opened"
+          ],
+          "correctIndex": 1,
+          "explanation": "Before affordable, reliable personal alarm clocks, human knocker-uppers patrolled streets before dawn tapping on upstairs windows until sleepers appeared.",
+          "source": "BBC News / Historical Archives",
+          "category": "a-tiny-history-lesson"
+        },
+        {
+          "id": "q-hm-2",
+          "question": "How do ancient Roman marine concrete piers actually seal cracks and strengthen in seawater?",
+          "options": [
+            "Lead rivets melted together beneath waves",
+            "Volcanic ash (pozzolana) and hot-mixed lime clasts crystallize and heal fractures",
+            "Tree resin coatings repelled water permanently",
+            "Builders buried marble statues inside every piling"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pozzolanic volcanic ash reacts with seawater to form interlocking aluminous tobermorite crystals, while reactive quicklime clasts recrystallize when water seeps into microcracks.",
+          "source": "MIT News / Science Advances",
+          "category": "a-tiny-history-lesson"
+        },
+        {
+          "id": "q-hm-3",
+          "question": "About how many bones is a newborn human baby born with before many fuse into 206 adult bones?",
+          "options": ["106", "206", "270 to 300", "450"],
+          "correctIndex": 2,
+          "explanation": "Newborns arrive with roughly 270 to 300 bone and cartilage elements—including flexible skull plates—that gradually ossify and fuse into 206 adult bones.",
+          "source": "Encyclopaedia Britannica — Human Skeleton",
+          "category": "human-body-secrets"
+        },
+        {
+          "id": "q-hm-4",
+          "question": "Why does walking through a doorway make you more likely to forget what you came into the room for?",
+          "options": [
+            "Doorframes disrupt indoor magnetic orientation",
+            "A brief drop in blood pressure when turning corners",
+            "Doorways act as cognitive 'event boundaries' that reset short-term working memory",
+            "Fluorescent lighting changes pupil dilation"
+          ],
+          "correctIndex": 2,
+          "explanation": "University of Notre Dame psychologist Gabriel Radvansky showed that crossing a doorway signals the brain to compartmentalize the prior room's memory frame.",
+          "source": "University of Notre Dame — Doorway Effect Study",
+          "category": "brain-teasers"
+        },
+        {
+          "id": "q-hm-5",
+          "question": "Which mythical creature serves as Scotland's official national animal?",
+          "options": ["Griffin", "Unicorn", "Dragon", "Phoenix"],
+          "correctIndex": 1,
+          "explanation": "Adopted onto royal Scottish heraldry and coins centuries ago, the white unicorn symbolized purity, chivalry, and fierce untamable independence.",
+          "source": "National Trust for Scotland",
+          "category": "strange-but-true"
+        }
+      ]
+    }
+  ]
+}

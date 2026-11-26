@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Crisp, happy, luminous white canvas */
+  --bg-ivory: #ffffff;
+  --bg-cream: #ffffff;
+  --bg-parchment: #f9f8f4;
+  --bg-butter-soft: #fff6d6;
+  --bg-sage-soft: #eaf5ee;
+  --bg-peach-soft: #fff0eb;
+  --bg-lavender-soft: #f4effe;
+
+  /* Playful elegant ink */
+  --ink-primary: #19271e;
+  --ink-secondary: #475a4d;
+  --ink-muted: #718476;
+
+  /* Playful vibrant botanical & sunshine tones */
+  --forest: #2d5941;
+  --forest-light: #417558;
+  --olive: #567e58;
+  --butter: #f7d14e;
+  --butter-deep: #a06e00;
+  --peach: #ff7f62;
+  --terracotta: #de6042;
+  --lavender: #7a63d2;
+
+  --border-subtle: rgba(45, 89, 65, 0.10);
+  --border-strong: rgba(45, 89, 65, 0.22);
+  --card-shadow: 0 12px 36px -12px rgba(45, 89, 65, 0.08), 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.dark {
+  --bg-ivory: #0f1612;
+  --bg-cream: #17211b;
+  --bg-parchment: #1f2b23;
+  --bg-butter-soft: rgba(247, 209, 78, 0.15);
+  --bg-sage-soft: rgba(142, 204, 163, 0.15);
+  --bg-peach-soft: rgba(255, 127, 98, 0.15);
+  --bg-lavender-soft: rgba(162, 143, 235, 0.15);
+
+  --ink-primary: #f8f6f0;
+  --ink-secondary: #cad5cc;
+  --ink-muted: #94a397;
+
+  --forest: #a2dba9;
+  --forest-light: #bde9c3;
+  --olive: #98c29b;
+  --butter: #f8d75e;
+  --butter-deep: #fae27c;
+  --peach: #ff9d85;
+  --terracotta: #e9826a;
+  --lavender: #baabfa;
+
+  --border-subtle: rgba(248, 246, 240, 0.12);
+  --border-strong: rgba(248, 246, 240, 0.22);
+  --card-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+@theme inline {
+  --font-serif: "Fraunces Variable", "Cormorant Garamond", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", "Fraunces Variable", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Subtle, playful dot constellation surface on crisp white */
+.paper-surface {
+  background-color: var(--bg-ivory);
+  background-image: radial-gradient(rgba(86, 126, 88, 0.05) 1.2px, transparent 0);
+  background-size: 26px 26px;
+}
+
+.dark .paper-surface {
+  background-image: radial-gradient(rgba(248, 215, 94, 0.04) 1.2px, transparent 0);
+}
+
+/* Luminous happy rounded card styling */
+.editorial-card {
+  background-color: var(--bg-cream);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--card-shadow);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.22s ease, box-shadow 0.25s ease;
+}
+
+.editorial-card-interactive:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: 0 18px 44px -14px rgba(45, 89, 65, 0.12), 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.font-display {
+  font-family: var(--font-serif);
+  font-variation-settings: "opsz" 48;
+  letter-spacing: -0.02em;
+}
+
+.font-italic-quote {
+  font-family: var(--font-editorial);
+  font-style: italic;
+}
+
+/* Custom joyful range slider */
+input[type="range"].editorial-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bg-parchment);
+  border: 1px solid var(--border-subtle);
+  outline: none;
+}
+
+input[type="range"].editorial-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--forest);
+  border: 3px solid var(--butter);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].editorial-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].editorial-range::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--forest);
+  border: 3px solid var(--butter);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}

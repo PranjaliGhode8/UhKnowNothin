@@ -1,0 +1,436 @@
+{
+  "factOrFiction": [
+    {
+      "id": "fof-01",
+      "statement": "Oxford University began teaching students more than 300 years before the Aztec Empire was founded.",
+      "isFact": true,
+      "explanation": "Fact! Teaching existed at Oxford by 1096 CE, whereas the Aztec Triple Alliance formed in 1428 CE (following Tenochtitlan's founding in 1325 CE).",
+      "source": "University of Oxford & Encyclopaedia Britannica",
+      "category": "a-tiny-history-lesson"
+    },
+    {
+      "id": "fof-02",
+      "statement": "Goldfish only have a three-second memory span.",
+      "isFact": false,
+      "explanation": "Fiction! Fisheries scientists and animal behavior researchers have trained goldfish to navigate mazes, remember feeding times, and recognize visual cues for months.",
+      "source": "Australian Museum / Animal Cognition Research",
+      "category": "animal-kingdom"
+    },
+    {
+      "id": "fof-03",
+      "statement": "Astronauts can easily spot the Great Wall of China with the naked eye from the Moon.",
+      "isFact": false,
+      "explanation": "Fiction! NASA astronauts—including Apollo crews and China's Yang Liwei—confirmed the Great Wall is invisible from the Moon and exceedingly hard to discern even from low Earth orbit without zoom lenses.",
+      "source": "NASA Johnson Space Center",
+      "category": "space-mysteries"
+    },
+    {
+      "id": "fof-04",
+      "statement": "An octopus has three hearts and pale blue, copper-based blood.",
+      "isFact": true,
+      "explanation": "Fact! Two branchial hearts pump blood through the gills while one systemic heart circulates oxygen via copper-rich hemocyanin.",
+      "source": "Natural History Museum (London)",
+      "category": "animal-kingdom"
+    },
+    {
+      "id": "fof-05",
+      "statement": "Bats are completely blind and rely solely on echolocation to see the world.",
+      "isFact": false,
+      "explanation": "Fiction! Every known species of bat has functional eyes. Many fruit bats don't echolocate at all and have sharp night vision.",
+      "source": "Smithsonian Institution — Bat Biology",
+      "category": "animal-kingdom"
+    },
+    {
+      "id": "fof-06",
+      "statement": "Medieval cathedral windows are thicker at the bottom because glass slowly flows like a liquid over centuries.",
+      "isFact": false,
+      "explanation": "Fiction! Glass is a rigid amorphous solid at room temperature. Old blown panes were naturally uneven, and glaziers typically placed the heavier, thicker edge at the bottom for stability.",
+      "source": "Corning Museum of Glass / Scientific American",
+      "category": "strange-but-true"
+    },
+    {
+      "id": "fof-07",
+      "statement": "Botanically speaking, bananas and tomatoes are true berries, while strawberries are not.",
+      "isFact": true,
+      "explanation": "Fact! Botanical berries develop from a single flower with one ovary and internal seeds—making bananas and tomatoes true berries, whereas strawberries are aggregate accessory fruits.",
+      "source": "Encyclopaedia Britannica",
+      "category": "strange-but-true"
+    },
+    {
+      "id": "fof-08",
+      "statement": "Humans only use 10% of their brains.",
+      "isFact": false,
+      "explanation": "Fiction! Neuroimaging confirms virtually every brain region has active function—even during sleep—and the organ consumes roughly 20% of your entire resting energy budget.",
+      "source": "PNAS / Johns Hopkins Medicine",
+      "category": "human-body-secrets"
+    },
+    {
+      "id": "fof-09",
+      "statement": "A day (one full spin) on Venus takes longer than a Venusian year around the Sun.",
+      "isFact": true,
+      "explanation": "Fact! Venus rotates backwards once every ~243 Earth days while completing an orbit around the Sun in ~225 Earth days.",
+      "source": "NASA Science — Venus Facts",
+      "category": "space-mysteries"
+    },
+    {
+      "id": "fof-10",
+      "statement": "Scotland's official national animal is the mythical unicorn.",
+      "isFact": true,
+      "explanation": "Fact! Adopted onto Scottish royal coats of arms and coins centuries ago, the white unicorn symbolized purity, chivalry, and untamable spirit.",
+      "source": "National Trust for Scotland",
+      "category": "strange-but-true"
+    },
+    {
+      "id": "fof-11",
+      "statement": "An average fluffy white cumulus cloud weighs only a few kilograms—about the same as a feather pillow.",
+      "isFact": false,
+      "explanation": "Fiction! A typical 1 km³ cumulus cloud contains roughly 500 metric tons (500,000 kg) of microscopic water droplets kept afloat by rising warm air.",
+      "source": "U.S. Geological Survey (USGS)",
+      "category": "everyday-science"
+    },
+    {
+      "id": "fof-12",
+      "statement": "Your stomach replaces its surface cellular lining every few days so gastric acid doesn't digest it.",
+      "isFact": true,
+      "explanation": "Fact! Protected by alkaline mucus and fast-dividing stem cells, the stomach surface epithelium renews roughly every 3 to 5 days.",
+      "source": "Encyclopaedia Britannica — Gastric Mucosa",
+      "category": "human-body-secrets"
+    }
+  ],
+  "guessTheAnimal": [
+    {
+      "id": "gta-01",
+      "animal": "Tardigrade",
+      "illustrationKey": "tardigrade",
+      "clues": [
+        "I am microscopic—usually under half a millimeter long—with eight stubby legs tipped by tiny claws.",
+        "When my mossy pond dries out, I curl into a glass-like 'tun' state and pause almost all metabolism.",
+        "In 2007, the European Space Agency sent me outside a spacecraft, and I survived the vacuum and radiation of open space."
+      ],
+      "options": ["Tardigrade", "Hydra", "Rotifer", "Krill"],
+      "funFact": "Often nicknamed 'water bears' or 'moss piglets,' tardigrades can endure temperatures near -200°C and pressures far deeper than the Mariana Trench.",
+      "source": "European Space Agency / Britannica"
+    },
+    {
+      "id": "gta-02",
+      "animal": "Platypus",
+      "illustrationKey": "platypus",
+      "clues": [
+        "When 18th-century European naturalists first saw a preserved specimen of me, they thought someone had stitched a duck and a beaver together as a hoax.",
+        "I am a mammal that lays leathery eggs, and males carry a venomous spur on each hind ankle.",
+        "I hunt underwater with my eyes, ears, and nostrils shut—detecting faint electrical impulses from shrimp muscles using 40,000 sensors in my bill."
+      ],
+      "options": ["Platypus", "Echidna", "Beaver", "Manatee"],
+      "funFact": "Platypuses also biofluoresce greenish-blue under ultraviolet light and have no true acid-secreting stomach!",
+      "source": "Australian Museum / National Geographic"
+    },
+    {
+      "id": "gta-03",
+      "animal": "Peacock Mantis Shrimp",
+      "illustrationKey": "mantis-shrimp",
+      "clues": [
+        "My eyes sit on independent stalks and pack 12 to 16 distinct types of color photoreceptors—far more than humans' three.",
+        "Despite my name, I am neither a praying mantis nor a true shrimp, but an ancient marine stomatopod.",
+        "My spring-loaded club strikes prey faster than a .22-caliber bullet—moving so quickly it boils surrounding water into collapsing cavitation bubbles."
+      ],
+      "options": ["Peacock Mantis Shrimp", "Pistol Shrimp", "Horseshoe Crab", "Nautilus"],
+      "funFact": "Because its club accelerates at over 10,000 g, engineers study the mantis shrimp's impact-resistant saddle and shell layers for lightweight armor.",
+      "source": "University of California Museum of Paleontology / Nature"
+    },
+    {
+      "id": "gta-04",
+      "animal": "Superb Lyrebird",
+      "illustrationKey": "lyrebird",
+      "clues": [
+        "I live in Australian damp eucalyptus forests and wear a dramatic, harp-shaped tail during courtship displays.",
+        "I possess the most complex syrinx (vocal organ) of any songbird, allowing me to sing dual notes simultaneously.",
+        "I can flawlessly mimic over twenty local bird calls—and startlingly realistic camera shutters, car alarms, and forestry chainsaws."
+      ],
+      "options": ["Superb Lyrebird", "Northern Mockingbird", "African Grey Parrot", "Bowerbird"],
+      "funFact": "Wild lyrebirds even coordinate song choreography with synchronized tail-dancing on carefully cleared forest 'display mounds.'",
+      "source": "Australian National Botanic Gardens / Cornell Lab of Ornithology"
+    },
+    {
+      "id": "gta-05",
+      "animal": "Axolotl",
+      "illustrationKey": "axolotl",
+      "clues": [
+        "My Aztec Nahuatl name roughly translates to 'water dog,' and my wild habitat is limited to Mexico City's Lake Xochimilco canals.",
+        "Unlike most amphibians, I exhibit neoteny—keeping my feathery external gills and swimming underwater for my entire adult life.",
+        "If injured, I can regenerate entire limbs, tail vertebrae, jawbones, and even portions of my heart and brain without scarring."
+      ],
+      "options": ["Axolotl", "Mudpuppy", "Olm", "Poison Dart Frog"],
+      "funFact": "An axolotl's genome is roughly ten times larger than the human genome—about 32 billion base pairs long!",
+      "source": "Smithsonian National Zoo / Nature"
+    },
+    {
+      "id": "gta-06",
+      "animal": "Narwhal",
+      "illustrationKey": "narwhal",
+      "clues": [
+        "I spend my entire life in icy Arctic waters and can dive more than 1,500 meters beneath winter sea ice.",
+        "Medieval merchants sold my spiral ivory treasure across Europe as genuine 'unicorn horn.'",
+        "My famous 3-meter spiral 'horn' is actually an overgrown left canine tooth packed with up to 10 million nerve endings that sense seawater salinity."
+      ],
+      "options": ["Narwhal", "Beluga Whale", "Swordfish", "Bowhead Whale"],
+      "funFact": "Narwhals lack a dorsal fin—which helps them glide safely beneath shifting sheets of Arctic pack ice without snagging.",
+      "source": "NOAA Fisheries / Smithsonian Magazine"
+    },
+    {
+      "id": "gta-07",
+      "animal": "Bare-Nosed Wombat",
+      "illustrationKey": "wombat-cubes",
+      "clues": [
+        "I am an Australian marsupial with a backward-facing pouch so digging dirt doesn't spill onto my joey.",
+        "My rear end is reinforced by thick cartilage plates—used to block burrow entrances against predators like dingoes.",
+        "I am the only known animal on Earth to produce neat, flat-sided cube-shaped droppings."
+      ],
+      "options": ["Bare-Nosed Wombat", "Koala", "Tasmanian Devil", "Quokka"],
+      "funFact": "Wombats dig elaborate multi-room burrow networks that can shelter other wildlife during Australian bushfires.",
+      "source": "Soft Matter / Australian Wildlife Conservancy"
+    },
+    {
+      "id": "gta-08",
+      "animal": "Common Octopus",
+      "illustrationKey": "octopus-three-hearts",
+      "clues": [
+        "I have no skeleton inside or outside—allowing me to squeeze through any gap wider than my hard parrot-like beak.",
+        "Specialized skin sacs called chromatophores let me change color, pattern, and bumpy texture in fractions of a second.",
+        "I carry three beating hearts, copper-rich pale blue blood, and neuron clusters distributed down all eight arms."
+      ],
+      "options": ["Common Octopus", "Cuttlefish", "Giant Squid", "Chambered Nautilus"],
+      "funFact": "About two-thirds of an octopus's neurons reside in its eight arms rather than its central head brain, letting arms solve tactile puzzles autonomously.",
+      "source": "Natural History Museum (London)"
+    }
+  ],
+  "brainTeasers": [
+    {
+      "id": "bt-01",
+      "title": "The Two-Minute Hourglass Puzzle",
+      "riddle": "You have two sand hourglasses: one measures exactly 7 minutes, and the other measures exactly 4 minutes. How can you time exactly 9 minutes of steeping tea without estimating?",
+      "hint": "Start both hourglasses at the exact same moment, and keep flipping whenever one empties until you capture a 1-minute or 2-minute remainder.",
+      "options": [
+        "Flip the 4-minute glass twice, then wait half of the 7-minute glass",
+        "Start both together; flip the 4-min at 4m, flip the 7-min at 7m, then flip the 7-min right back at 8m!",
+        "Start the 7-minute glass first, then start the 4-minute glass when half runs out",
+        "It is mathematically impossible with 7 and 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Start both at 0:00. At 4:00, the 4-min empties (3 min remain in the 7-min); flip the 4-min immediately. At 7:00, the 7-min empties (1 min remains in the 4-min); flip the 7-min immediately. At 8:00, the 4-min empties—meaning 1 minute has fallen into the 7-min glass! Flip the 7-min glass back over at 8:00; that 1 minute of sand empties out at exactly 9:00!"
+    },
+    {
+      "id": "bt-02",
+      "title": "The Candle & Clock Hands Riddle",
+      "riddle": "Excluding midnight-to-noon ambiguity—how many times in a full 24-hour day do the hour hand and minute hand of a classic analog clock overlap completely?",
+      "hint": "Think carefully about 11:00 to 1:00: the hands only meet once at 12:00 rather than twice!",
+      "options": ["24 times", "22 times", "12 times", "20 times"],
+      "correctIndex": 1,
+      "explanation": "In each 12-hour half-day, the minute hand laps the hour hand 12 - 1 = 11 times (at 12:00, ~1:05:27, ~2:10:55, ... skipping the 11 o'clock hour because they meet right at 12:00). Over 24 hours, that equals 22 exact overlaps."
+    },
+    {
+      "id": "bt-03",
+      "title": "The Lily Pad Pond",
+      "riddle": "A patch of botanical lily pads doubles in surface area every single day. If it takes 48 days for the lily pads to cover the entire pond, on which day did they cover half the pond?",
+      "hint": "Don't divide 48 in half! Work backwards by one single day from day 48.",
+      "options": ["Day 24", "Day 36", "Day 47", "Day 46"],
+      "correctIndex": 2,
+      "explanation": "Because the patch doubles every day, whatever size covers the pond on Day 48 must have been exactly half that size the day before—on Day 47! Exponential growth tricks human linear intuition."
+    },
+    {
+      "id": "bt-04",
+      "title": "The Three Unlabeled Tea Tins",
+      "riddle": "Three opaque tea tins are labeled 'Earl Grey', 'Chamomile', and 'Mixed Blend'—and you are told ALL THREE labels are currently wrong. You may draw just ONE tea bag from ONE tin without peeking inside. Which tin should you sample to relabel every tin with certainty?",
+      "hint": "Since every label is guaranteed wrong, think what happens if you draw from 'Mixed Blend.'",
+      "options": [
+        "Sample from the 'Earl Grey' tin",
+        "Sample from the 'Chamomile' tin",
+        "Sample from the 'Mixed Blend' tin",
+        "You must sample at least two tins"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sample the tin labeled 'Mixed Blend'! Because all labels are wrong, it CANNOT contain a mix—so if you draw a Chamomile bag, that tin is 100% Chamomile. Now the tin wrongly labeled 'Earl Grey' cannot be Earl Grey and cannot be Chamomile, so it MUST be Mixed Blend—leaving the final tin as Earl Grey!"
+    },
+    {
+      "id": "bt-05",
+      "title": "The Explorer's Compass Walk",
+      "riddle": "A polar naturalist leaves camp and walks 1 kilometer due south, turns and walks 1 kilometer due east, then walks 1 kilometer due north—and arrives right back at camp! What color is the bear standing outside the tent?",
+      "hint": "Near what special point on Earth does walking South, East, and North trace a closed triangle?",
+      "options": [
+        "Brown—there is not enough information to tell",
+        "White—camp must be right at the Geographic North Pole",
+        "Black—the path forms a rectangle near the equator",
+        "Silver—it happens near the South Pole too"
+      ],
+      "correctIndex": 1,
+      "explanation": "At the Geographic North Pole, walking 1 km south, 1 km east along a latitude line, and 1 km north along another meridian brings you straight back to the North Pole—home to white polar bears! (Bonus math nuance: circles near the South Pole also return you to camp, yet no bears live in Antarctica!)"
+    },
+    {
+      "id": "bt-06",
+      "title": "The Bat and Ball Classic (CRT)",
+      "riddle": "A vintage brass telescope and its leather case cost $110 in total. The telescope costs $100 more than the leather case. How much does the leather case cost?",
+      "hint": "Check if $10 + ($10 + $100) equals $110—spoiler: $10 + $110 = $120!",
+      "options": ["$10", "$5", "$15", "$9.50"],
+      "correctIndex": 1,
+      "explanation": "If the case costs c, then the telescope costs c + 100. Together: c + (c + 100) = 110, so 2c = 10, making the leather case $5 and the telescope $105 ($105 - $5 = $100 difference)!"
+    }
+  ],
+  "wouldYouRather": [
+    {
+      "id": "wyr-01",
+      "prompt": "If you were granted one lifetime ticket aboard a cosmic observatory...",
+      "optionA": {
+        "label": "Witness Earth 100 million years in the past",
+        "detail": "Walk carefully beside Cretaceous ferns, towering sauropods, and warm shallow inland seas.",
+        "curiosityNote": "You would arrive during the Late Cretaceous when atmospheric CO₂ was higher, sea levels covered much of central North America, and early flowering plants were blooming alongside dinosaurs."
+      },
+      "optionB": {
+        "label": "Witness Earth 100 million years in the future",
+        "detail": "Step into a transformed biosphere of shifted continents, new coastlines, and unrecognizable wildlife.",
+        "curiosityNote": "Plate tectonics move continents roughly as fast as fingernails grow (~2–5 cm/year)—enough over 100 million years to reshape ocean basins and birth entirely new mountain ranges."
+      },
+      "scienceTieIn": "Deep geological time reminds us that Earth's continents and climate have never stood still—every landscape we know is a temporary frame in a 4.5-billion-year film."
+    },
+    {
+      "id": "wyr-02",
+      "prompt": "Which extraordinary sensory superpower would you choose for everyday life?",
+      "optionA": {
+        "label": "See the ultraviolet & polarized light patterns invisible to humans",
+        "detail": "Watch flowers light up with hidden nectar landing strips like honeybees and birds see.",
+        "curiosityNote": "Many bees and birds possess ultraviolet cones that reveal bullseye guidance targets on seemingly plain yellow petals—plus polarized sky compasses hidden in daylight."
+      },
+      "optionB": {
+        "label": "Understand every living animal's vocalizations & tactile signals",
+        "detail": "Decode whale songs, honeybee waggle dances, and prairie dog alarm dialects.",
+        "curiosityNote": "Researchers have shown prairie dogs encode predator color, size, and speed in single chirps, while honeybees share compass direction and distance to blooms through figure-eight dances."
+      },
+      "scienceTieIn": "Biologists call an organism's unique sensory world its 'Umwelt'—proving every species experiences a wildly different reality in the exact same meadow."
+    },
+    {
+      "id": "wyr-03",
+      "prompt": "If you could spend one uninterrupted afternoon inside a historical curiosity...",
+      "optionA": {
+        "label": "Browse the Great Library of Alexandria at its height",
+        "detail": "Read lost Greek plays, ancient astronomical star charts, and Eratosthenes' Earth-circumference notes.",
+        "curiosityNote": "Around 240 BCE, Alexandria's chief librarian Eratosthenes measured midday shadow angles in two cities to calculate Earth's circumference within roughly 1–2% of the true figure!"
+      },
+      "optionB": {
+        "label": "Join the 1977 committee curating Voyager's Golden Record",
+        "detail": "Debate which human voices, animal songs, and music should sail into interstellar space for a billion years.",
+        "curiosityNote": "Carl Sagan's team actually debated including Chuck Berry's 'Johnny B. Goode' alongside Bach and blind blues—and successfully fought to preserve ordinary human laughter and whale songs."
+      },
+      "scienceTieIn": "Both libraries—one built of papyrus scrolls and one etched in gold-plated copper—capture humanity's oldest impulse: saving wonder for strangers across time."
+    },
+    {
+      "id": "wyr-04",
+      "prompt": "For a week-long scientific expedition, which frontier would call your name?",
+      "optionA": {
+        "label": "Descend in a submersible to deep-ocean hydrothermal vents",
+        "detail": "Explore pitch-black ecosystems thriving on Earth's volcanic heat rather than sunlight.",
+        "curiosityNote": "Discovered in 1977 near the Galápagos Rift, hydrothermal vent tube worms rely on chemosynthetic bacteria—proving complex life can thrive entirely without photosynthesis."
+      },
+      "optionB": {
+        "label": "Live aboard an orbital observatory floating 400 km above Earth",
+        "detail": "Watch 16 sunrises every 24 hours while delicate auroras shimmer beneath your window.",
+        "curiosityNote": "Astronauts aboard the International Space Station travel at ~28,000 km/h, witnessing a full sunrise and sunset roughly every 90 minutes."
+      },
+      "scienceTieIn": "Whether two miles beneath ocean waves or 250 miles overhead, life and physics continue surprising us at every boundary."
+    },
+    {
+      "id": "wyr-05",
+      "prompt": "Which subtle everyday mystery would you rather unravel forever?",
+      "optionA": {
+        "label": "Know the exact physics behind every dream you have each night",
+        "detail": "See how REM sleep weaves random memories into vivid surreal stories.",
+        "curiosityNote": "Sleep neuroscience suggests dreaming helps consolidate emotional memories, prune unneeded synapses, and rehearse social scenarios overnight."
+      },
+      "optionB": {
+        "label": "Master perfect intuitive probability in any real-world crowd or puzzle",
+        "detail": "Never get fooled by the Birthday Paradox, Monty Hall, or misleading statistics.",
+        "curiosityNote": "Human minds evolved for quick survival heuristics rather than combinatorics—which is why 23 people sharing birthdays surprises almost everyone at first."
+      },
+      "scienceTieIn": "Both REM dreams and probability puzzles remind us how creative—and playfully quirky—human cognition truly is."
+    }
+  ],
+  "guessTheYear": [
+    {
+      "id": "gty-01",
+      "event": "Earliest recorded evidence of teaching at the University of Oxford",
+      "context": "Scholars gathered in Oxford centuries before the printing press or the Aztec Empire.",
+      "year": 1096,
+      "minYear": 900,
+      "maxYear": 1600,
+      "explanation": "Historical records place early teaching at Oxford by 1096 CE—more than 330 years before the Aztec Triple Alliance formed in 1428.",
+      "source": "University of Oxford Archives"
+    },
+    {
+      "id": "gty-02",
+      "event": "Nicéphore Niépce captures the oldest surviving camera photograph ('View from the Window at Le Gras')",
+      "context": "Captured on a pewter plate coated in bitumen of Judea—requiring hours of sunlight exposure.",
+      "year": 1826,
+      "minYear": 1750,
+      "maxYear": 1920,
+      "explanation": "French inventor Joseph Nicéphore Niépce created the earliest surviving permanent photograph around 1826 (some sources note 1826–1827).",
+      "source": "Harry Ransom Center, University of Texas / Britannica"
+    },
+    {
+      "id": "gty-03",
+      "event": "Alexander Fleming discovers penicillin from a stray Penicillium mold",
+      "context": "Returning from holiday to a messy London lab, he noticed bacteria dissolving around a mold colony.",
+      "year": 1928,
+      "minYear": 1880,
+      "maxYear": 1970,
+      "explanation": "In September 1928 at St Mary's Hospital in London, Fleming observed Penicillium notatum halting Staphylococcus bacteria—ushering in the antibiotic age.",
+      "source": "Nobel Prize Archives / Science Museum"
+    },
+    {
+      "id": "gty-04",
+      "event": "The Great Emu War in Western Australia",
+      "context": "Soldiers armed with Lewis machine guns attempted to scatter 20,000 roaming emus from wheat farms.",
+      "year": 1932,
+      "minYear": 1890,
+      "maxYear": 1980,
+      "explanation": "In November–December 1932, Royal Australian Artillery soldiers withdrew after agile emus outmaneuvered the campaign.",
+      "source": "Australian Geographic / National Archives"
+    },
+    {
+      "id": "gty-05",
+      "event": "Apollo 11 astronauts Neil Armstrong and Buzz Aldrin first walk on the Moon",
+      "context": "Less than two millennia after Cleopatra's reign—and 66 years after the Wright brothers' first flight.",
+      "year": 1969,
+      "minYear": 1945,
+      "maxYear": 1995,
+      "explanation": "On July 20, 1969, Apollo 11 touched down at Tranquility Base, bringing humanity's first footsteps to another world.",
+      "source": "NASA History"
+    },
+    {
+      "id": "gty-06",
+      "event": "NASA launches Voyager 1 and Voyager 2 carrying the Golden Record",
+      "context": "Timed to exploit a rare 176-year alignment of Jupiter, Saturn, Uranus, and Neptune.",
+      "year": 1977,
+      "minYear": 1955,
+      "maxYear": 2005,
+      "explanation": "Voyager 2 launched August 20, 1977, followed by Voyager 1 on September 5, 1977—carrying gold-plated discs into interstellar space.",
+      "source": "NASA Jet Propulsion Laboratory"
+    },
+    {
+      "id": "gty-07",
+      "event": "Isabel Bear and Richard Thomas coin the word 'petrichor' for the smell of rain",
+      "context": "Published in Nature by two CSIRO chemists studying dry Australian rock oils.",
+      "year": 1964,
+      "minYear": 1920,
+      "maxYear": 2000,
+      "explanation": "In March 1964, CSIRO researchers named the scent after Greek 'petra' (stone) and 'ichor' (the fluid of the gods).",
+      "source": "Nature / CSIROpedia"
+    },
+    {
+      "id": "gty-08",
+      "event": "European Space Agency launches tardigrades into open space aboard FOTON-M3",
+      "context": "The microscopic 'water bears' became the first animals known to survive space vacuum and solar UV.",
+      "year": 2007,
+      "minYear": 1980,
+      "maxYear": 2025,
+      "explanation": "In September 2007, desiccated tardigrades spent 10 days exposed to open space in low Earth orbit—and many revived back on Earth.",
+      "source": "European Space Agency / Current Biology"
+    }
+  ]
+}

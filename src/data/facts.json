@@ -1,0 +1,642 @@
+[
+  {
+    "id": "fact-01",
+    "slug": "octopus-three-hearts",
+    "title": "The octopus has three hearts.",
+    "shortDescription": "Two hearts pump blood to the gills, while one pumps blood to the rest of the body.",
+    "fullExplanation": "An octopus circulates blood through a remarkably specialized three-heart cardiovascular system. Two smaller branchial hearts sit near the base of its gills and push deoxygenated blood through the gill capillaries to pick up oxygen.\n\nA third, larger systemic heart then pumps that oxygen-rich blood throughout the rest of the octopus's body and arms. Curiously, when an octopus swims by jet propulsion, the systemic heart temporarily stops beating—which quickly exhausts the animal and explains why octopuses prefer crawling gracefully across the seafloor.\n\nTo add to the marvel, octopus blood is naturally pale blue. Instead of iron-based hemoglobin, cephalopods rely on copper-rich hemocyanin, which transports oxygen far more efficiently in cold, low-oxygen ocean water.",
+    "deepWonder": "Because swimming briefly pauses their main heart, wild octopuses conserve energy by strolling on their arms—each of which contains clusters of neurons that can taste and react independently.",
+    "category": "animal-kingdom",
+    "image": "octopus-three-hearts",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "wombats-cube-shaped-poop",
+      "honeybees-recognize-human-faces",
+      "cornea-breathes-oxygen-from-air"
+    ],
+    "source": "Natural History Museum (London) — Octopus Anatomy & Physiology",
+    "sourceUrl": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us.html",
+    "publishedDate": "2026-11-25"
+  },
+  {
+    "id": "fact-02",
+    "slug": "flamingos-born-gray",
+    "title": "Flamingos are actually born gray, not pink.",
+    "shortDescription": "Their iconic rosy plumage arrives later—painted entirely by carotenoid pigments in their diet.",
+    "fullExplanation": "Newly hatched flamingo chicks emerge covered in soft, pale gray or snowy-white down with straight bills. Nothing about a newborn chick hints at the coral and salmon hues of an adult flock.\n\nOver their first year or two, young flamingos wade into shallow saline lagoons to filter-feed on brine shrimp, microscopic crustaceans, and cyanobacteria (blue-green algae). Those tiny organisms contain carotenoids—specifically pigments like canthaxanthin and beta-carotene, the same family of natural pigments that turn carrots orange.\n\nEnzymes in the flamingo's liver break down those ingested carotenoids and deposit them into growing feathers, leg skin, and even bill markings. Without carotenoid-rich food, captive flamingos gradually fade back toward white.",
+    "deepWonder": "When adult flamingos pour energy into feeding chicks with carotenoid-rich 'crop milk' produced in their upper digestive tract, parents temporarily turn noticeably paler themselves.",
+    "category": "animal-kingdom",
+    "image": "flamingo-pigment",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "bananas-are-berries-strawberries-arent",
+      "octopus-three-hearts",
+      "what-if-insects-vanished"
+    ],
+    "source": "Encyclopaedia Britannica — Flamingo Biology & Diet",
+    "sourceUrl": "https://www.britannica.com/animal/flamingo-bird",
+    "publishedDate": "2026-11-24"
+  },
+  {
+    "id": "fact-03",
+    "slug": "honeybees-recognize-human-faces",
+    "title": "Honeybees can learn to recognize individual human faces.",
+    "shortDescription": "Even with a brain smaller than a sesame seed, bees remember facial proportions to find sweet rewards.",
+    "fullExplanation": "Despite possessing roughly one million neurons—compared with about 86 billion in a human brain—the Western honeybee (Apis mellifera) is capable of surprisingly sophisticated visual recognition.\n\nIn landmark experiments published in the Journal of Experimental Biology by vision researcher Adrian Dyer and collaborators, honeybees were trained with tiny drops of sugar water to distinguish monochrome photographs of human faces. Even when lighting changed or faces were slightly altered, the bees picked the rewarded face more than 80% of the time.\n\nFollow-up studies revealed that honeybees don't merely memorize a bright pixel or hair outline; they use configural processing, noticing the spatial arrangement between eyes, nose, and mouth—similar in principle to how human brains identify faces in a crowd.",
+    "deepWonder": "For a creature that navigates meadows full of complex petal shapes, recognizing spatial geometry turns out to be a versatile survival skill that transfers seamlessly to human portraits.",
+    "category": "animal-kingdom",
+    "image": "honeybee-botanical",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "what-if-insects-vanished",
+      "doorway-effect-psychology",
+      "octopus-three-hearts"
+    ],
+    "source": "Journal of Experimental Biology — Honeybee Visual Processing",
+    "sourceUrl": "https://journals.biologists.com/jeb/article/208/24/4709/15536/Honeybee-vision-can-bees-recognise-human-faces",
+    "publishedDate": "2026-11-23"
+  },
+  {
+    "id": "fact-04",
+    "slug": "wombats-cube-shaped-poop",
+    "title": "Wombats are the only known animals that produce cube-shaped feces.",
+    "shortDescription": "Variable elasticity inside the wombat's intestine molds dry droppings into neat, non-rolling cubes.",
+    "fullExplanation": "Bare-nosed wombats (Vombatus ursinus) leave distinctive six-sided cubes perched atop rocks, fallen logs, and burrows across Australian woodlands. Because wombats communicate territory through scent markers, flat-sided cubes stay put on sloped perches instead of rolling down hillsides.\n\nFor decades, biologists puzzled over how a circular digestive tract could form sharp corners. In 2021, a multidisciplinary team led by Patricia Yang and Scott Carver published findings in the journal Soft Matter explaining the secret.\n\nThe final 17% of a wombat's intestine alternates between two stiffer and two more flexible bands of tissue. As the extremely dry fecal matter moves forward under rhythmic muscle contractions over several days, the uneven wall stiffness squeezes and flattens four distinct edges.",
+    "deepWonder": "Engineers studying the wombat's intestinal physics noticed it creates crisp geometric shapes by molding rather than cutting—a principle relevant to manufacturing soft materials.",
+    "category": "animal-kingdom",
+    "image": "wombat-cubes",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "octopus-three-hearts",
+      "bananas-are-berries-strawberries-arent",
+      "great-emu-war-1932"
+    ],
+    "source": "Soft Matter (Royal Society of Chemistry) — Intestine Mechanics in Wombats",
+    "sourceUrl": "https://pubs.rsc.org/en/content/articlelanding/2021/sm/d0sm01230k",
+    "publishedDate": "2026-11-22"
+  },
+  {
+    "id": "fact-05",
+    "slug": "day-on-venus-longer-than-year",
+    "title": "A single day on Venus lasts longer than a Venusian year.",
+    "shortDescription": "Venus spins backwards so languidly that it completes an orbit around the Sun before finishing one full rotation.",
+    "fullExplanation": "On Earth, a single spin takes 24 hours while our journey around the Sun takes 365 days. On Venus, that familiar cosmic rhythm flips completely upside down.\n\nVenus takes approximately 225 Earth days to complete one full orbit around the Sun—its year. Yet its sidereal rotation on its own axis takes about 243 Earth days. Even stranger, Venus spins in retrograde motion (clockwise when viewed from above Earth's north pole), meaning the Sun rises in the west and sets in the east.\n\nBecause the planet's orbital motion and backwards spin interact, one full solar day—from one sunrise to the next on Venus's cloud-shrouded surface—lasts roughly 117 Earth days.",
+    "deepWonder": "High above Venus's sluggish rocky crust, upper-level sulfuric acid clouds whip completely around the globe in just four Earth days—a phenomenon astronomers call atmospheric super-rotation.",
+    "category": "space-mysteries",
+    "image": "venus-retrograde",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "saturn-north-pole-hexagon",
+      "what-if-earth-stopped-spinning",
+      "voyager-golden-record"
+    ],
+    "source": "NASA Science — Venus Planetary Facts",
+    "sourceUrl": "https://science.nasa.gov/venus/venus-facts/",
+    "publishedDate": "2026-11-21"
+  },
+  {
+    "id": "fact-06",
+    "slug": "saturn-north-pole-hexagon",
+    "title": "Saturn's north pole hosts a giant, persistent six-sided jet stream.",
+    "shortDescription": "Twice as wide as Earth, a mysterious geometric storm system has circled Saturn's pole for decades.",
+    "fullExplanation": "Hovering over Saturn's north pole is one of the most startling geometric sights in our solar system: a crisp, six-sided atmospheric jet stream spanning roughly 29,000 kilometers across—wide enough to fit two planet Earths side by side.\n\nFirst glimpsed in Voyager spacecraft imagery in 1981 and observed in extraordinary clarity by NASA's Cassini orbiter from 2006 to 2017, the hexagon rotates almost in sync with Saturn's deep radio emissions. Inside its corners sits a swirling central vortex resembling a colossal hurricane.\n\nPlanetary scientists recreate similar polygonal waves in laboratory tanks of spinning fluid. Under the right speed gradient between adjacent atmospheric bands, fluid dynamics naturally lock a circular jet stream into a stable standing wave with six straight sides.",
+    "deepWonder": "Stranger still, Saturn's south pole displays no hexagon at all—just an enormous oval-shaped vortex—reminding astronomers how small atmospheric differences produce radically different worlds.",
+    "category": "space-mysteries",
+    "image": "saturn-hexagon",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "day-on-venus-longer-than-year",
+      "neutron-star-density",
+      "what-if-you-fell-into-black-hole"
+    ],
+    "source": "NASA Science — Cassini Observations of Saturn's Hexagon",
+    "sourceUrl": "https://science.nasa.gov/resource/saturns-hexagon/",
+    "publishedDate": "2026-11-20"
+  },
+  {
+    "id": "fact-07",
+    "slug": "neutron-star-density",
+    "title": "A sugar-cube-sized piece of a neutron star would weigh hundreds of millions of tons on Earth.",
+    "shortDescription": "When giant stars collapse, matter crushes so tightly that empty space inside atoms practically vanishes.",
+    "fullExplanation": "Most of what we think of as solid matter is actually empty space separating atomic nuclei from orbiting electrons. When a star roughly 8 to 20 times more massive than our Sun exhausts its nuclear fuel and explodes in a supernova, gravity crushes its core beyond ordinary limits.\n\nElectrons and protons are squeezed together until they form predominantly neutrons, packing more mass than our entire Sun into a sphere merely 20 kilometers wide—roughly the length of Manhattan.\n\nAt that astonishing density, NASA estimates a single cubic centimeter of neutron star material—about the volume of a sugar cube—would weigh roughly 400 million to 1 billion metric tons under Earth's gravity.",
+    "deepWonder": "Rapidly spinning neutron stars called pulsars sweep lighthouse beams of radio waves across the cosmos with timing precision rivaling atomic clocks.",
+    "category": "space-mysteries",
+    "image": "neutron-star",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "what-if-you-fell-into-black-hole",
+      "saturn-north-pole-hexagon",
+      "cumulus-cloud-weight"
+    ],
+    "source": "NASA Goddard Space Flight Center — Neutron Stars",
+    "sourceUrl": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "publishedDate": "2026-11-19"
+  },
+  {
+    "id": "fact-08",
+    "slug": "voyager-golden-record",
+    "title": "Voyager 1 carries whale songs and greetings in 55 languages beyond our solar system.",
+    "shortDescription": "A gold-plated copper phonograph disc aboard NASA's farthest spacecraft acts as humanity's interstellar time capsule.",
+    "fullExplanation": "Launched in 1977 to explore the outer planets, NASA's twin Voyager spacecraft crossed into interstellar space decades later and now drift billions of kilometers past the Sun's protective magnetic bubble.\n\nBolted onto each craft's side is a 12-inch gold-plated copper phonograph disc curated by a committee led by astronomer Carl Sagan. Should any intelligent spacefaring civilization ever encounter Voyager, an etched aluminum cover explains in cosmic hydrogen-transition diagrams how to play the record with its included stylus.\n\nEncoded into its grooves are 115 analog images of Earth, natural sounds of surf, thunder, and footsteps, humpback whale songs, musical selections from Bach, blind bluesman Blind Willie Johnson, and Peruvian panpipes, plus spoken greetings in 55 languages—from ancient Akkadian to Mandarin.",
+    "deepWonder": "Voyager's Golden Record carries an expected shelf life of over a billion years in the vacuum of interstellar space, likely outlasting Earth's continents.",
+    "category": "space-mysteries",
+    "image": "voyager-record",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "cleopatra-and-the-moon-landing",
+      "day-on-venus-longer-than-year",
+      "what-if-the-moon-disappeared"
+    ],
+    "source": "NASA Jet Propulsion Laboratory — The Voyager Golden Record",
+    "sourceUrl": "https://voyager.jpl.nasa.gov/golden-record/",
+    "publishedDate": "2026-11-18"
+  },
+  {
+    "id": "fact-09",
+    "slug": "oxford-older-than-aztec-empire",
+    "title": "Oxford University began teaching more than three centuries before the Aztec Empire formed.",
+    "shortDescription": "Scholars gathered in Oxford around 1096 CE—while Tenochtitlan wasn't founded until 1325 CE.",
+    "fullExplanation": "Our mental map of history often sorts civilizations into separate drawers: 'ancient empires' in one corner and 'modern universities' in another. In reality, those timelines overlap in surprising ways.\n\nRecords confirm teaching was already taking place in Oxford by 1096 CE, and the scholarly community expanded rapidly after 1167 when King Henry II banned English students from attending the University of Paris.\n\nAcross the Atlantic Ocean, the Mexica people founded their island capital of Tenochtitlan in 1325 CE, and the formal Aztec Triple Alliance—the Aztec Empire—emerged in 1428 CE. That means Oxford's lecture halls had been educating students for over 330 years by the time the Aztec Empire rose.",
+    "deepWonder": "Even older still is the University of al-Qarawiyyin in Fez, Morocco, founded by Fatima al-Fihri in 859 CE and recognized by UNESCO as the oldest continually operating degree-granting institution.",
+    "category": "a-tiny-history-lesson",
+    "image": "oxford-spire",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "cleopatra-and-the-moon-landing",
+      "self-healing-roman-concrete",
+      "knocker-uppers-human-alarm-clocks"
+    ],
+    "source": "University of Oxford — Introduction and History & Britannica",
+    "sourceUrl": "https://www.ox.ac.uk/about/organisation/history",
+    "publishedDate": "2026-11-17"
+  },
+  {
+    "id": "fact-10",
+    "slug": "cleopatra-and-the-moon-landing",
+    "title": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+    "shortDescription": "Roughly 2,530 years separated Cleopatra from Khufu's Great Pyramid, versus just 1,999 years before Apollo 11.",
+    "fullExplanation": "Because ancient Egypt stretches across such an immense span of human history, it is easy to imagine pyramids, pharaohs, and Roman-era queens occupying the same historical neighborhood.\n\nIn truth, the Great Pyramid of Giza was constructed for Pharaoh Khufu around 2560 BCE during Egypt's Old Kingdom. When Cleopatra VII—the last active ruler of the Ptolemaic Kingdom—reigned in Alexandria and died in 30 BCE, those stone monuments were already more than 2,500 years old.\n\nBy comparison, Neil Armstrong and Buzz Aldrin stepped onto the Moon in 1969 CE, just 1,999 years after Cleopatra's death—more than five centuries closer to her lifetime than she was to the builders of Giza.",
+    "deepWonder": "To ancient Romans visiting Egypt in Cleopatra's day, the Great Pyramid was already older than ancient Rome is to us today.",
+    "category": "a-tiny-history-lesson",
+    "image": "cleopatra-moon",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "oxford-older-than-aztec-empire",
+      "self-healing-roman-concrete",
+      "voyager-golden-record"
+    ],
+    "source": "Encyclopaedia Britannica — Cleopatra & Pyramids of Giza",
+    "sourceUrl": "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt",
+    "publishedDate": "2026-11-16"
+  },
+  {
+    "id": "fact-11",
+    "slug": "self-healing-roman-concrete",
+    "title": "Ancient Roman harbor concrete grows stronger and heals cracks over centuries.",
+    "shortDescription": "Volcanic ash and hot-mixed lime clasts allow Roman structures to seal tiny fractures when water creeps in.",
+    "fullExplanation": "Modern Portland cement structures exposed to salty ocean waves frequently erode within decades. Yet dozens of ancient Roman seawalls, piers, and breakwaters built 2,000 years ago still endure relentless Mediterranean tides.\n\nRoman engineers blended lime with pozzolana—volcanic ash originally quarried near Mount Vesuvius—to form a mortar that sets even underwater. Over centuries, seawater reacting with the ash forms rare interlocking mineral crystals like aluminous tobermorite that reinforce the concrete matrix.\n\nIn 2023, researchers at MIT and partner institutions demonstrated another secret: white specks long dismissed as poor mixing are actually reactive quicklime clasts created by hot-mixing. When cracks admit water, those clasts dissolve and recrystallize, naturally stitching small fractures closed.",
+    "deepWonder": "Materials scientists are actively adapting Roman hot-mixing recipes today to design longer-lasting modern concrete with a smaller carbon footprint.",
+    "category": "a-tiny-history-lesson",
+    "image": "roman-concrete",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "medieval-glass-not-liquid",
+      "oxford-older-than-aztec-empire",
+      "cleopatra-and-the-moon-landing"
+    ],
+    "source": "MIT News / Science Advances — Hot-Mixed Roman Concrete",
+    "sourceUrl": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+    "publishedDate": "2026-11-15"
+  },
+  {
+    "id": "fact-12",
+    "slug": "knocker-uppers-human-alarm-clocks",
+    "title": "Before affordable alarm clocks, workers hired human 'knocker-uppers' to wake them.",
+    "shortDescription": "Armed with long bamboo poles or pea-shooters, early risers tapped bedroom windows across industrial Britain.",
+    "fullExplanation": "During the 19th and early 20th centuries in British and Irish mill towns, factories and docks ran on rigid shifts—long before inexpensive, dependable bedside alarm clocks sat on every nightstand.\n\nEnter a quintessential Victorian profession: the 'knocker-upper.' Paid a few pence each week by dockworkers, weavers, and railway staff, a knocker-upper patrolled cobblestone streets before dawn carrying a long bamboo rod fitted with wire bristles—or a hollow tube used as a pea-shooter.\n\nThey tapped steadily on second-story glass or fired dried peas at specific panes, refusing to leave until the sleepy customer appeared at the window to confirm they were awake. One famous East London knocker-upper, Mary Smith, famously woke clients with a pea-shooter well into the 1930s.",
+    "deepWonder": "And who woke the knocker-upper? Many simply stayed awake all night and slept during the day—like human watchtowers keeping an entire neighborhood on schedule.",
+    "category": "a-tiny-history-lesson",
+    "image": "knocker-upper-lantern",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "great-emu-war-1932",
+      "oxford-older-than-aztec-empire",
+      "scotland-national-animal-unicorn"
+    ],
+    "source": "BBC News / Historical Archives — The Life of a Knocker-Upper",
+    "sourceUrl": "https://www.bbc.com/news/uk-england-35840393",
+    "publishedDate": "2026-11-14"
+  },
+  {
+    "id": "fact-13",
+    "slug": "stomach-lining-regeneration",
+    "title": "Your stomach replaces its surface lining every few days so it doesn't digest itself.",
+    "shortDescription": "A shield of alkaline mucus and rapidly dividing cells keeps corrosive hydrochloric acid safely contained.",
+    "fullExplanation": "Inside your stomach churns a potent digestive bath containing pepsin enzymes and hydrochloric acid strong enough to sit between pH 1.5 and 3.5—acidic enough to dissolve zinc metal and neutralize dangerous microbes swallowed with food.\n\nWhy doesn't that acid immediately digest your own stomach wall? First, specialized mucus-secreting cells coat the interior in a thick, sticky gel infused with bicarbonate, creating a nearly neutral buffer right against the tissue.\n\nSecond, the surface epithelial cells live on a relentless renewal schedule. Damaged or worn surface cells are continuously sloughed off and replaced by rapidly dividing stem cells tucked inside gastric pits—refreshing the surface lining roughly every 3 to 5 days.",
+    "deepWonder": "Your sense of taste also renews rapidly: taste receptor cells on your tongue turn over roughly every 10 to 14 days.",
+    "category": "human-body-secrets",
+    "image": "stomach-botanical",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "cornea-breathes-oxygen-from-air",
+      "brain-consumes-twenty-percent-energy",
+      "babies-born-with-more-bones"
+    ],
+    "source": "Encyclopaedia Britannica — Human Digestive System & Gastric Mucosa",
+    "sourceUrl": "https://www.britannica.com/science/human-digestive-system/Gastric-mucosa",
+    "publishedDate": "2026-11-13"
+  },
+  {
+    "id": "fact-14",
+    "slug": "brain-consumes-twenty-percent-energy",
+    "title": "Your brain weighs just 2% of your body—yet burns roughly 20% of your resting energy.",
+    "shortDescription": "Firing billions of electrical and chemical signals around the clock demands roughly 20 watts of continuous power.",
+    "fullExplanation": "Tipping the scales at roughly 1.4 kilograms (about three pounds), the adult human brain makes up only about 2% of total body weight. Yet physiologically, it is by far the body's hungriest organ.\n\nEven when you are quietly daydreaming or fast asleep, your brain consumes about 20% of all oxygen and glucose circulating through your bloodstream—equivalent to roughly 12 to 20 watts of steady metabolic power, comparable to a modest household LED bulb.\n\nMost of that energy doesn't go to solving math problems; rather, neurons spend enormous amounts of fuel running tiny molecular ion pumps that constantly recharge electrical voltage across cell membranes so signals stay ready to fire at a millisecond's notice.",
+    "deepWonder": "Because intense mental focus increases regional blood flow by only a tiny fraction above baseline, the brain runs near high power all day—even while resting.",
+    "category": "human-body-secrets",
+    "image": "brain-constellation",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "tetris-effect-perception",
+      "doorway-effect-psychology",
+      "stomach-lining-regeneration"
+    ],
+    "source": "PNAS — Appraising the Brain's Energy Budget",
+    "sourceUrl": "https://www.pnas.org/doi/10.1073/pnas.172399499",
+    "publishedDate": "2026-11-12"
+  },
+  {
+    "id": "fact-15",
+    "slug": "cornea-breathes-oxygen-from-air",
+    "title": "Your corneas absorb oxygen directly from the air—because they have no blood vessels.",
+    "shortDescription": "To stay crystal clear like a clean lens, the front window of your eye breathes through your tears.",
+    "fullExplanation": "Nearly every living tissue in the human body relies on an intricate web of red capillaries to deliver oxygen. There is one sparkling exception right in front of your pupils: the cornea.\n\nIf tiny blood vessels threaded across the cornea, shadows and red blood cells would blur your vision. Evolution solved this optical dilemma by making the cornea completely avascular—devoid of blood vessels—and structurally organized out of perfectly spaced collagen fibers.\n\nInstead of receiving oxygen from blood, outer corneal cells dissolve oxygen directly from the open air into the thin film of tears covering your eyes, while inner layers draw oxygen and nutrients from the clear aqueous humor fluid behind them.",
+    "deepWonder": "That direct air exchange explains why modern breathable contact lenses are crafted from silicone hydrogels designed to let atmospheric oxygen pass straight through to the cornea.",
+    "category": "human-body-secrets",
+    "image": "cornea-lens",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "mirror-reversal-illusion",
+      "stomach-lining-regeneration",
+      "octopus-three-hearts"
+    ],
+    "source": "American Academy of Ophthalmology — Cornea Anatomy",
+    "sourceUrl": "https://www.aao.org/eye-health/anatomy/cornea-103",
+    "publishedDate": "2026-11-11"
+  },
+  {
+    "id": "fact-16",
+    "slug": "babies-born-with-more-bones",
+    "title": "Newborns arrive with roughly 270 to 300 bones, which gradually fuse into 206.",
+    "shortDescription": "Flexible cartilage and unfused skull plates help infants grow rapidly before knitting into an adult skeleton.",
+    "fullExplanation": "An adult human skeleton famously holds 206 sturdy bones. Yet if you could count the skeletal segments inside a newborn baby, you would find nearly 300 separate pieces of bone and cartilage.\n\nMany infant bones begin as supple cartilage or sit in multiple sections—like the separate cranial plates in the skull separated by soft spots (fontanelles), or the distinct segments that later merge into the pelvis and sternum.\n\nThat extra flexibility lets a baby curl safely inside the womb, navigate birth smoothly, and leave room for the brain to triple in size during early childhood. Through a process called ossification, many neighboring bones fuse together by young adulthood.",
+    "deepWonder": "Even kneecaps begin life as smooth cartilage cushions and don't fully harden into solid bone until a child is several years old.",
+    "category": "human-body-secrets",
+    "image": "skeleton-botanical",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "stomach-lining-regeneration",
+      "brain-consumes-twenty-percent-energy",
+      "flamingos-born-gray"
+    ],
+    "source": "Encyclopaedia Britannica — Human Skeleton Development",
+    "sourceUrl": "https://www.britannica.com/science/human-skeleton",
+    "publishedDate": "2026-11-10"
+  },
+  {
+    "id": "fact-17",
+    "slug": "bananas-naturally-radioactive",
+    "title": "Bananas are naturally slightly radioactive—and physicists use them as a playful unit of dose.",
+    "shortDescription": "Because bananas contain potassium-40, scientists joke about the harmless 'Banana Equivalent Dose.'",
+    "fullExplanation": "Open a lunchbox banana and you are holding a tiny trace of natural radioactivity—though nothing to lose sleep over. Bananas are rich in potassium, a vital mineral for nerves and muscles, and about 0.0117% of all potassium on Earth exists as the naturally occurring radioactive isotope potassium-40.\n\nEating one average banana imparts an infinitesimal dose of roughly 0.1 microsieverts—about 1% of the natural background radiation you already absorb every single day from soil, cosmic rays, and your own body.\n\nTo help non-scientists grasp tiny radiation numbers without panic, health physicists invented the whimsical 'Banana Equivalent Dose' (BED)—pointing out that living near a properly shielded nuclear power plant for a year often exposes people to less radiation than eating a handful of bananas.",
+    "deepWonder": "And because your body tightly regulates total potassium levels, eating extra bananas simply prompts your kidneys to excrete excess potassium rather than storing extra radioactivity.",
+    "category": "everyday-science",
+    "image": "banana-atom",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "bananas-are-berries-strawberries-arent",
+      "petrichor-smell-of-rain",
+      "cumulus-cloud-weight"
+    ],
+    "source": "U.S. Environmental Protection Agency — Natural Radioactivity in Food",
+    "sourceUrl": "https://www.epa.gov/radtown/natural-radioactivity-food",
+    "publishedDate": "2026-11-09"
+  },
+  {
+    "id": "fact-18",
+    "slug": "mpemba-effect-hot-water-freezes",
+    "title": "Under certain conditions, hot water can freeze faster than cold water.",
+    "shortDescription": "First documented in modern science by Tanzanian schoolboy Erasto Mpemba, warm liquids sometimes race ahead to ice.",
+    "fullExplanation": "In 1963, Tanzanian high school student Erasto Mpemba noticed something baffling while making ice cream in class: placing hot milk mixture into the freezer produced solid ice cream sooner than placing cool mixture inside at the same time. When he asked visiting physicist Denis Osborne why, Osborne tested the claim in the lab—and confirmed it happened.\n\nKnown today as the Mpemba effect (and hinted at centuries earlier by Aristotle and Francis Bacon), the phenomenon doesn't happen in every setup, yet remains one of physics' favorite everyday puzzles.\n\nProposed explanations include brisk evaporation reducing the remaining warm water volume, stronger thermal convection currents stirring heat outward, and changes in dissolved gases altering freezing thresholds. In 2020, physicists even demonstrated an analogous quantum and colloidal Mpemba effect in controlled lab systems.",
+    "deepWonder": "Sometimes the boldest scientific questions come not from particle accelerators, but from a teenager paying attention while stirring warm ice cream.",
+    "category": "everyday-science",
+    "image": "mpemba-frost",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "cumulus-cloud-weight",
+      "petrichor-smell-of-rain",
+      "medieval-glass-not-liquid"
+    ],
+    "source": "Nature — Observation of an Exponentially Faster Cooling (Mpemba Effect)",
+    "sourceUrl": "https://www.nature.com/articles/s41586-020-2560-x",
+    "publishedDate": "2026-11-08"
+  },
+  {
+    "id": "fact-19",
+    "slug": "petrichor-smell-of-rain",
+    "title": "Human noses can detect the smell of rain at parts-per-trillion sensitivity.",
+    "shortDescription": "Called petrichor, the earthy perfume after a summer downpour comes from plant oils and soil microbes.",
+    "fullExplanation": "Step outside right after rain kisses warm pavement or dry garden earth and an unmistakable, nostalgic fragrance rises into the air. In 1964, Australian CSIRO chemists Isabel Joy Bear and Richard Thomas named this scent 'petrichor,' combining the Greek words for stone (petra) and the mythical fluid in the veins of the gods (ichor).\n\nDuring dry weather, certain plants release volatile oils that settle into porous soil and rock crevices. When raindrops strike, microscopic air bubbles trap and catapult aerosols upward—carrying both plant oils and a pungent organic molecule called geosmin produced by harmless Streptomyces bacteria.\n\nHuman olfactory receptors are astonishingly tuned to geosmin, able to sense just a few molecules per trillion parts of air—sharper than a shark detecting trace blood in seawater.",
+    "deepWonder": "Some anthropologists hypothesize this acute sensitivity helped early ancestors and nomadic animals locate distant rainfall and fresh water across arid landscapes.",
+    "category": "everyday-science",
+    "image": "petrichor-rain",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "cumulus-cloud-weight",
+      "mpemba-effect-hot-water-freezes",
+      "bananas-naturally-radioactive"
+    ],
+    "source": "Smithsonian Magazine / CSIRO — The Science of Petrichor",
+    "sourceUrl": "https://www.smithsonianmag.com/science-nature/what-makes-rain-smell-so-good-13806085/",
+    "publishedDate": "2026-11-07"
+  },
+  {
+    "id": "fact-20",
+    "slug": "cumulus-cloud-weight",
+    "title": "A fluffy white cumulus cloud weighs roughly 500 metric tons—around 100 elephants.",
+    "shortDescription": "Even though a fair-weather cloud looks lighter than air, its vast volume hides an enormous mass of water.",
+    "fullExplanation": "Gazing up at a drifting cotton-ball cloud on a bright afternoon, it is tempting to assume clouds weigh next to nothing. Yet according to calculations popularized by the National Center for Atmospheric Research and the U.S. Geological Survey, clouds are extraordinarily heavy.\n\nA typical fair-weather cumulus cloud measures roughly one kilometer across, one kilometer deep, and one kilometer tall—filling one billion cubic meters of sky. Each cubic meter holds about half a gram of liquid water droplets.\n\nMultiply half a gram by one billion cubic meters and you arrive at 500 million grams—or 500,000 kilograms (about 1.1 million pounds). Why doesn't it crash down? Because that immense mass is divided among trillions of microscopic droplets spread over a vast volume, buoyed gently by rising currents of warm air.",
+    "deepWonder": "Cumulonimbus storm clouds tower far taller and denser than peaceful cumulus puffs, carrying millions of tons of water and ice aloft.",
+    "category": "everyday-science",
+    "image": "cumulus-cloud",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "petrichor-smell-of-rain",
+      "what-if-earth-stopped-spinning",
+      "neutron-star-density"
+    ],
+    "source": "U.S. Geological Survey — How Much Does a Cloud Weigh?",
+    "sourceUrl": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-does-a-cloud-weigh",
+    "publishedDate": "2026-11-06"
+  },
+  {
+    "id": "fact-21",
+    "slug": "bananas-are-berries-strawberries-arent",
+    "title": "Botanically speaking, bananas and kiwis are berries—while strawberries are not.",
+    "shortDescription": "Science defines a berry by the flower's ovary structure, turning everyday fruit bowls upside down.",
+    "fullExplanation": "Everyday kitchen labels and strict botanical definitions rarely agree. In botany, a true 'berry' is a simple fleshy fruit that develops from a single flower containing just one ovary, with seeds nestled inside the soft pericarp.\n\nUnder that textbook rule, bananas, grapes, tomatoes, blueberries, eggplants, and kiwis all qualify cleanly as genuine berries. (Wild bananas hold large hard seeds inside; grocery Cavendish bananas are cultivated seedless varieties.)\n\nMeanwhile, strawberries and raspberries miss the cut entirely! A strawberry flower packs dozens of tiny separate ovaries. The juicy red fruit we eat is actually a swollen stem tip (called an accessory receptacle), and the tiny speckly 'seeds' dotting the outside are individual dry fruits called achenes.",
+    "deepWonder": "Even watermelons and pumpkins belong to a close botanical cousin of the berry known as a pepo—essentially a thick-rinded berry.",
+    "category": "strange-but-true",
+    "image": "botanical-berry",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "bananas-naturally-radioactive",
+      "flamingos-born-gray",
+      "scotland-national-animal-unicorn"
+    ],
+    "source": "Encyclopaedia Britannica — Botanical Definition of a Berry",
+    "sourceUrl": "https://www.britannica.com/science/berry-plant-reproductive-body",
+    "publishedDate": "2026-11-05"
+  },
+  {
+    "id": "fact-22",
+    "slug": "medieval-glass-not-liquid",
+    "title": "Antique cathedral windows aren't thicker at the bottom because glass flows like a liquid.",
+    "shortDescription": "Medieval glassblowers simply placed the heavier, uneven bottom edge downward when fitting panes into lead frames.",
+    "fullExplanation": "One of science's most poetic urban legends holds that glass is a supercooled liquid creeping slowly downward under gravity, causing centuries-old church stained glass to swell along the bottom edge.\n\nIn reality, glass is a rigid amorphous solid whose molecules are locked far too tightly to sag noticeably at ambient temperatures. Materials scientists calculate that for medieval cathedral glass to flow visibly at room temperature would take trillions of times longer than the entire age of the universe.\n\nWhy, then, are many old panes thicker along one edge? Medieval craftspeople made 'crown' or 'broad cylinder' glass by spinning or blowing molten glass, producing uneven sheets. Practical glaziers naturally placed the thicker, heavier edge at the base for structural stability—though plenty of surviving panes sit thicker at the top or side.",
+    "deepWonder": "Astronomical telescope mirrors polished to tolerances finer than a fraction of a wavelength of light also stay completely distortion-free across decades.",
+    "category": "strange-but-true",
+    "image": "cathedral-window",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "self-healing-roman-concrete",
+      "mpemba-effect-hot-water-freezes",
+      "oxford-older-than-aztec-empire"
+    ],
+    "source": "Scientific American / Corning Museum of Glass — Fact or Fiction: Glass Is a Liquid",
+    "sourceUrl": "https://www.scientificamerican.com/article/fact-fiction-glass-liquid/",
+    "publishedDate": "2026-11-04"
+  },
+  {
+    "id": "fact-23",
+    "slug": "scotland-national-animal-unicorn",
+    "title": "Scotland's official national animal is the mythical unicorn.",
+    "shortDescription": "Adopted onto royal heraldry centuries ago, the chained white unicorn symbolized fierce independence and purity.",
+    "fullExplanation": "Many nations choose lions, eagles, bears, or stags as proud emblems. Scotland famously chose a creature of myth: the white unicorn.\n\nIn Celtic lore and medieval bestiaries, the unicorn stood for innocence, nobility, healing, and—above all—untamable courage, believed to prefer death over capture. Scottish monarchs adopted the unicorn on royal coats of arms and gold coins (known as 'unicorns') beginning in the late 14th and 15th centuries.\n\nNotice how heraldic Scottish unicorns almost always wear a golden crown-collar attached to a broken or looped chain: historically, monarchs used the chain to show that only a righteous king could tame an otherwise unconquerable beast. Even today, the Royal Coat of Arms of the United Kingdom pairs an English lion alongside a Scottish unicorn.",
+    "deepWonder": "In medieval apothecaries across Europe, spiral narwhal tusks brought back by Arctic sailors were traded at astronomical prices as genuine 'unicorn horns.'",
+    "category": "strange-but-true",
+    "image": "heraldic-unicorn",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "great-emu-war-1932",
+      "knocker-uppers-human-alarm-clocks",
+      "oxford-older-than-aztec-empire"
+    ],
+    "source": "National Trust for Scotland — Why the Unicorn Is Scotland's National Animal",
+    "sourceUrl": "https://www.nts.org.uk/stories/the-unicorn-scotlands-national-animal",
+    "publishedDate": "2026-11-03"
+  },
+  {
+    "id": "fact-24",
+    "slug": "great-emu-war-1932",
+    "title": "In 1932, Australian soldiers with machine guns waged the 'Great Emu War'—and lost.",
+    "shortDescription": "Around 20,000 roaming emus outmaneuvered Royal Australian Artillery gunners across wheat country.",
+    "fullExplanation": "In late 1932, roughly 20,000 emus migrating after their breeding season descended upon struggling farms in Western Australia's Campion district, flattening fences and devouring precious wheat crops during the Great Depression.\n\nAppealing for federal help, veteran farmers received a surprising dispatch: Major G.P.W. Meredith and two soldiers of the Royal Australian Artillery arrived with two Lewis machine guns and 10,000 rounds of ammunition.\n\nInstead of standing like predictable targets, the six-foot-tall flightless birds scattered into small agile flocks, dashed across bumpy scrub at up to 50 km/h, and stayed out of effective range. After several weeks and nearly 9,860 rounds expended with fewer than 1,000 emus stopped, the military withdrew—leaving newspapers to declare victory for the emus.",
+    "deepWonder": "Later, constructing long stretches of sturdy barrier fencing proved vastly more effective at protecting crops than machine guns ever were.",
+    "category": "strange-but-true",
+    "image": "emu-expedition",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "scotland-national-animal-unicorn",
+      "wombats-cube-shaped-poop",
+      "knocker-uppers-human-alarm-clocks"
+    ],
+    "source": "Australian Geographic — On This Day: The Emu Wars Begin",
+    "sourceUrl": "https://www.australiangeographic.com.au/topics/wildlife/2016/10/on-this-day-the-emu-wars-begin/",
+    "publishedDate": "2026-11-02"
+  },
+  {
+    "id": "fact-25",
+    "slug": "mirror-reversal-illusion",
+    "title": "A mirror doesn't flip left and right—it actually reverses front to back.",
+    "shortDescription": "Your reflection seems horizontally swapped only because your mind imagines walking around to face yourself.",
+    "fullExplanation": "Raise your right hand in front of a bathroom mirror and the person looking back raises what appears to be their left hand—yet your head stays solidly at the top and your feet at the bottom. Why does a flat sheet of glass care about left versus right, but ignore up versus down?\n\nAs physicist Richard Feynman delighted in explaining, the mirror has no idea which way gravity points. What a flat mirror actually flips is depth—the z-axis pointing straight into and out of the glass. Your nose points south toward the mirror; your reflection's nose points north back at you.\n\nThe illusion of left-right reversal happens inside our own imaginations! Because human bodies are roughly symmetric left-to-right (not top-to-bottom), when we look at a reflection we mentally rotate our body around a vertical axis—like turning around a flagpole to step inside the mirror's shoes.",
+    "deepWonder": "Try lying sideways in front of a mirror: your mirror image still reverses front-to-back, while your brain reinterprets the horizontal axis.",
+    "category": "brain-teasers",
+    "image": "mirror-symmetry",
+    "difficulty": "Mind-Bender",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "birthday-paradox-23-people",
+      "cornea-breathes-oxygen-from-air",
+      "tetris-effect-perception"
+    ],
+    "source": "Exploratorium Science Snacks — Mirror Symmetry & Optical Reversal",
+    "sourceUrl": "https://www.exploratorium.edu/snacks/mirror-mirror",
+    "publishedDate": "2026-11-01"
+  },
+  {
+    "id": "fact-26",
+    "slug": "birthday-paradox-23-people",
+    "title": "With just 23 random people in a room, there's over a 50% chance two share a birthday.",
+    "shortDescription": "Our brains intuitively compare everyone to ourselves, overlooking how fast pairwise combinations explode.",
+    "fullExplanation": "At first blush, needing only 23 people out of 365 days in a year to reach better-than-even odds of a shared birthday sounds mathematically impossible. How could 23 people cover half the calendar?\n\nThe trick lies in realizing the Birthday Problem does not ask whether anyone matches YOUR specific birthday—that would indeed be rare (only 22 comparisons). Instead, it asks whether ANY two people in the room share ANY birthday.\n\nAmong 23 people, there are (23 × 22) / 2 = 253 distinct pairs checking for a match! Calculating the probability that every single person misses all earlier birthdays gives roughly 49.27%, leaving a 50.73% probability that at least one pair celebrates on the exact same day. By 70 people, the odds climb past 99.9%.",
+    "deepWonder": "Mathematician Richard von Mises posed this famous counterintuitive puzzle in 1939, and cryptographers still apply 'birthday attack' math to digital security today.",
+    "category": "brain-teasers",
+    "image": "birthday-paradox",
+    "difficulty": "Mind-Bender",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "mirror-reversal-illusion",
+      "doorway-effect-psychology",
+      "mpemba-effect-hot-water-freezes"
+    ],
+    "source": "Encyclopaedia Britannica — The Birthday Problem",
+    "sourceUrl": "https://www.britannica.com/science/birthday-problem",
+    "publishedDate": "2026-10-31"
+  },
+  {
+    "id": "fact-27",
+    "slug": "doorway-effect-psychology",
+    "title": "Walking through a doorway triggers an 'event boundary' that quietly erases short-term thoughts.",
+    "shortDescription": "Psychologists call it the Doorway Effect: entering a new room prompts your brain to file away old context.",
+    "fullExplanation": "Everyone has experienced that mildly comical pause: striding purposefully into the kitchen, stopping in front of the refrigerator, and realizing you have no memory of what you came to fetch.\n\nIn 2011, psychologist Gabriel Radvansky and colleagues at the University of Notre Dame tested this quirk in both real rooms and virtual environments. Volunteers carried objects in hidden backpacks and crossed equal distances either inside a single room or across a doorway into an adjacent room.\n\nCrossing a doorway caused participants to forget what they had just picked up significantly more often than walking the exact same distance within one space. Cognitive scientists explain that doorways act as 'event boundaries,' signaling the brain to tidy up the current mental chapter and load a fresh spatial frame.",
+    "deepWonder": "Even imagining walking through a doorway—or switching cleanly between digital browser tabs—can produce a milder version of the same memory reset.",
+    "category": "brain-teasers",
+    "image": "doorway-arch",
+    "difficulty": "Quick Wonder",
+    "readTimeMinutes": 2,
+    "relatedFacts": [
+      "tetris-effect-perception",
+      "brain-consumes-twenty-percent-energy",
+      "honeybees-recognize-human-faces"
+    ],
+    "source": "University of Notre Dame — Walking Through Doorways Causes Forgetting",
+    "sourceUrl": "https://news.nd.edu/news/walking-through-doorways-causes-forgetting-new-research-shows/",
+    "publishedDate": "2026-10-30"
+  },
+  {
+    "id": "fact-28",
+    "slug": "tetris-effect-perception",
+    "title": "Intense focus can trigger the 'Tetris Effect'—leaving shapes drifting behind closed eyelids.",
+    "shortDescription": "Even people with severe amnesia still hallucinated falling blocks at bedtime after practicing the puzzle game.",
+    "fullExplanation": "Spend an entire rainy weekend arranging falling tetrominoes—or pruning weeds, sorting spreadsheets, or spotting chess forks—and when you finally switch off the lamp to sleep, your mind may keep involuntarily rotating shapes across the dark.\n\nHarvard Medical School sleep researcher Robert Stickgold and colleagues documented this phenomenon scientifically in the journal Science in 2000. Over 60% of volunteers who played Tetris for seven hours across three days reported vivid hypnagogic imagery of falling blocks as they drifted into sleep.\n\nMost astonishingly, densely amnesic patients—people with damaged hippocampi who could not remember ever touching the game just hours earlier—still saw geometric Tetris shapes falling behind their eyelids at bedtime, proving procedural visual memory runs on separate neural tracks.",
+    "deepWonder": "Psychologists notice a parallel cognitive spillover during waking hours too: avid Tetris players catch themselves mentally packing grocery shelves or city skylines together with zero gaps.",
+    "category": "brain-teasers",
+    "image": "tetris-geometry",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "doorway-effect-psychology",
+      "brain-consumes-twenty-percent-energy",
+      "mirror-reversal-illusion"
+    ],
+    "source": "Science / Harvard Medical School — Replaying the Game: Hypnagogic Images",
+    "sourceUrl": "https://www.science.org/doi/10.1126/science.290.5490.350",
+    "publishedDate": "2026-10-29"
+  },
+  {
+    "id": "fact-29",
+    "slug": "what-if-earth-stopped-spinning",
+    "title": "What if Earth suddenly stopped spinning—while the atmosphere kept moving?",
+    "shortDescription": "At the equator, air and oceans already hurtle eastward at 1,670 km/h—faster than the speed of sound.",
+    "fullExplanation": "Standing still on a sunny afternoon feels peaceful only because Earth, its oceans, the air around you, and your own shoes are spinning smoothly together. At the equator, Earth's eastward surface rotation zips along at roughly 1,670 kilometers per hour (about 1,040 mph).\n\nIf solid rock instantaneously slammed to a halt while the atmosphere and oceans obeyed inertia and kept moving, equatorial regions would experience immediate supersonic winds—far faster than any recorded hurricane—scouring landscapes and hurling colossal walls of ocean water onto eastern coastlines.\n\nAfter the chaos settled, life on a non-spinning Earth would face an even stranger reality: one single day-night cycle would stretch to an entire year—six months of scorching daylight followed by six months of deep freeze—while Earth's protective magnetic field would weaken dramatically.",
+    "deepWonder": "Because Earth spins fastest at the equator and slows toward zero right at the poles, standing near the North or South Pole would shield you from the initial supersonic gusts.",
+    "category": "what-if",
+    "image": "earth-whirlwind",
+    "difficulty": "Mind-Bender",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "what-if-the-moon-disappeared",
+      "day-on-venus-longer-than-year",
+      "cumulus-cloud-weight"
+    ],
+    "source": "Smithsonian National Air and Space Museum — What If Earth Stopped Spinning?",
+    "sourceUrl": "https://airandspace.si.edu/stories/editorial/what-if-earth-stopped-spinning",
+    "publishedDate": "2026-10-28"
+  },
+  {
+    "id": "fact-30",
+    "slug": "what-if-the-moon-disappeared",
+    "title": "What if the Moon vanished tomorrow?",
+    "shortDescription": "Ocean tides wouldn't disappear entirely, yet Earth's climate tilt could wobble dramatically over millennia.",
+    "fullExplanation": "If our Moon quietly blinked out of existence tonight, the most immediate shift would ripple across the world's coastlines. Because the Moon provides roughly two-thirds of Earth's tidal force, high and low tides would shrink dramatically—leaving only smaller solar tides driven by the Sun, disrupting coastal estuaries and tidal creatures.\n\nNight skies would suddenly grow drastically darker, transforming navigation and predation rhythms for countless nocturnal animals from sea turtles to dung beetles.\n\nOver millions of years, the deepest consequence would play out invisibly in Earth's orientation. Today, the Moon's gravitational pull stabilizes Earth's 23.5-degree axial tilt—the gentle lean responsible for reliable seasons. Without that lunar anchor, planetary tugs from Jupiter and Venus could gradually swing Earth's tilt wildly, triggering extreme glacial and tropical climate swings.",
+    "deepWonder": "In reality, our Moon isn't disappearing anytime soon—though tidal friction gently nudges it away from Earth by about 3.8 centimeters every year.",
+    "category": "what-if",
+    "image": "moon-tides",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "what-if-earth-stopped-spinning",
+      "voyager-golden-record",
+      "cleopatra-and-the-moon-landing"
+    ],
+    "source": "NASA Science — Earth's Moon: Why It Matters",
+    "sourceUrl": "https://science.nasa.gov/moon/facts/",
+    "publishedDate": "2026-10-27"
+  },
+  {
+    "id": "fact-31",
+    "slug": "what-if-insects-vanished",
+    "title": "What if every insect on Earth suddenly disappeared?",
+    "shortDescription": "Insects pollinate three-quarters of flowering plants and quietly recycle soil life across continents.",
+    "fullExplanation": "It is easy to daydream about mosquito-free summer evenings, yet biologists emphasize how quickly human life depends on tiny six-legged neighbors. According to the UN Food and Agriculture Organization, roughly 75% of flowering plant species and over a third of global food crop volume depend at least partly on animal pollinators—chiefly wild bees, hoverflies, beetles, moths, and butterflies.\n\nWithout insects, orchards, berries, coffee, cocoa, almonds, and countless wildflowers would plunge in reproduction. At the same time, amphibians, freshwater fish, reptiles, and songbirds—many of which rear chicks almost exclusively on caterpillars and aquatic insect larvae—would face immediate food collapse.\n\nJust as crucially, dung beetles, termites, and carrion insects break down dead wood, leaves, and waste, returning vital nitrogen and minerals to soil.",
+    "deepWonder": "Ecologist E.O. Wilson famously remarked that if humanity vanished, the rest of nature would flourish—whereas if insects vanished, terrestrial ecosystems would rapidly collapse.",
+    "category": "what-if",
+    "image": "pollinator-meadow",
+    "difficulty": "Deep Dive",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "honeybees-recognize-human-faces",
+      "bananas-are-berries-strawberries-arent",
+      "flamingos-born-gray"
+    ],
+    "source": "Smithsonian Institution — Benefits of Insects & FAO Pollination",
+    "sourceUrl": "https://www.si.edu/spotlight/buginfo/benefits",
+    "publishedDate": "2026-10-26"
+  },
+  {
+    "id": "fact-32",
+    "slug": "what-if-you-fell-into-black-hole",
+    "title": "What if you fell into a black hole—would time seem to freeze?",
+    "shortDescription": "From afar you appear paused at the edge forever, yet your own wristwatch keeps ticking right across the horizon.",
+    "fullExplanation": "Einstein's general theory of relativity predicts a mesmerizing split in perspective near a black hole's event horizon—the boundary beyond which even light cannot escape.\n\nSuppose a friend watched you drift down from a distant spaceship through a powerful telescope. Because intense gravity slows the passage of time relative to distant space and stretches outgoing light toward longer, dimmer red wavelengths, your friend would see you appear to slow down, redden, and virtually freeze right above the event horizon—never quite seen crossing it.\n\nFrom your own point of view, however, your wristwatch ticks smoothly onward as you slip right across the point of no return in finite time. Before reaching the center of a stellar-mass black hole, extreme tidal gravity pulling harder on your feet than your head would stretch you into a long thin strand—a phenomenon astrophysicists cheerfully call 'spaghettification.'",
+    "deepWonder": "Supermassive black holes like Sagittarius A* have gentler tidal forces right at their vast outer horizons, meaning an astronaut wouldn't notice extreme stretching until deeper inside.",
+    "category": "what-if",
+    "image": "black-hole-horizon",
+    "difficulty": "Mind-Bender",
+    "readTimeMinutes": 3,
+    "relatedFacts": [
+      "neutron-star-density",
+      "saturn-north-pole-hexagon",
+      "what-if-earth-stopped-spinning"
+    ],
+    "source": "NASA Science — Black Holes & Gravity",
+    "sourceUrl": "https://science.nasa.gov/universe/black-holes/",
+    "publishedDate": "2026-10-25"
+  }
+]

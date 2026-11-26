@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cat-brain-teasers",
+    "slug": "brain-teasers",
+    "name": "Brain Teasers",
+    "tagline": "Paradoxes, perception tricks, and clever mental knots",
+    "description": "Explore optical illusions, probability surprises, and quirks of human memory that quietly prove how strangely our minds interpret reality.",
+    "icon": "Sparkles",
+    "accent": "butter"
+  },
+  {
+    "id": "cat-strange-but-true",
+    "slug": "strange-but-true",
+    "name": "Strange but True",
+    "tagline": "Verified oddities stranger than tall tales",
+    "description": "From botanical paradoxes to unexpected historical skirmishes, these documented truths sound completely invented until you check the archive.",
+    "icon": "Compass",
+    "accent": "olive"
+  },
+  {
+    "id": "cat-space-mysteries",
+    "slug": "space-mysteries",
+    "name": "Space Mysteries",
+    "tagline": "Distant worlds, cosmic storms, and starlight secrets",
+    "description": "Journey across planets with backwards days, geometric polar jet streams, crushed stellar cores, and golden records sailing past the solar wind.",
+    "icon": "MoonStar",
+    "accent": "forest"
+  },
+  {
+    "id": "cat-human-body-secrets",
+    "slug": "human-body-secrets",
+    "name": "Human Body Secrets",
+    "tagline": "Quiet miracles unfolding inside your own cells",
+    "description": "Discover how transparent eyes breathe directly from the air, why newborns carry extra bones, and how your stomach stays ahead of its own acid.",
+    "icon": "HeartPulse",
+    "accent": "amber"
+  },
+  {
+    "id": "cat-tiny-history",
+    "slug": "a-tiny-history-lesson",
+    "name": "A Tiny History Lesson",
+    "tagline": "Unexpected timelines and forgotten human ingenuity",
+    "description": "Bite-sized historical revelations that bend your sense of time—connecting medieval lecture halls, self-healing Roman harbors, and human alarm clocks.",
+    "icon": "Landmark",
+    "accent": "olive"
+  },
+  {
+    "id": "cat-what-if",
+    "slug": "what-if",
+    "name": "What If...?",
+    "tagline": "Thought experiments grounded in real physics and nature",
+    "description": "Ask wild hypothetical questions about Earth's spin, vanishing moons, missing pollinators, or black hole horizons—answered with real science.",
+    "icon": "Orbit",
+    "accent": "butter"
+  },
+  {
+    "id": "cat-animal-kingdom",
+    "slug": "animal-kingdom",
+    "name": "Animal Kingdom",
+    "tagline": "Remarkable anatomy and clever creature adaptations",
+    "description": "Meet three-hearted cephalopods, face-recognizing honeybees, cube-making marsupials, and birds painted pink by their lunch.",
+    "icon": "Feather",
+    "accent": "forest"
+  },
+  {
+    "id": "cat-everyday-science",
+    "slug": "everyday-science",
+    "name": "Everyday Science",
+    "tagline": "Hidden physics and chemistry hiding in plain sight",
+    "description": "Uncover the surprising science behind rain-scented soil, floating cumulus clouds, warm-water freezing, and bananas in your fruit bowl.",
+    "icon": "FlaskConical",
+    "accent": "amber"
+  }
+]
