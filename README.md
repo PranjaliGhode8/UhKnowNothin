@@ -1,4 +1,4 @@
-# 🐱 UhKnowNothin — Daily Curiosity Platform
+# 🐱 UhKnowNothin — Daily Curiosity Platform:  https://pranjalighode8.github.io/UhKnowNothin/
 
 > *"A little wonder for your day."*  
 > *"You know nothing. Until today."*
