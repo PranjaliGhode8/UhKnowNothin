@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🐱 UhKnowNothin — Daily Curiosity Platform
 
-## Getting Started
+> *"A little wonder for your day."*  
+> *"You know nothing. Until today."*
 
-First, run the development server:
+**Live Website:** [https://pranjalighode8.github.io/UhKnowNothin/](https://pranjalighode8.github.io/UhKnowNothin/)
+
+---
+
+## ✨ Overview
+
+**UhKnowNothin** is a free-to-use daily curiosity and entertainment platform designed to spark wonder in everyday life. Discover unbelievable verified facts, dive into space mysteries, test your brain with daily challenges, and explore interactive curiosities with playful cat companions!
+
+### 🌟 Features
+
+- **Daily Curiosity Fact:** Prominently featured daily discovery with explanations, verified sources, and social sharing.
+- **8 Curated Categories:**
+  - 🧠 Brain Teasers
+  - 🔍 Strange but True
+  - 🌌 Space Mysteries
+  - 🧬 Human Body Secrets
+  - 📜 A Tiny History Lesson
+  - ❓ What If...?
+  - 🐾 Animal Kingdom
+  - 🔬 Everyday Science
+- **Interactive Games Arcade:**
+  - *Fact or Fiction?* — Test your truth detector against 10 tricky assertions.
+  - *Guess the Animal* — Unlock progressive clues to reveal the creature.
+  - *Daily Brain Teaser* — Exercise your lateral thinking with riddles.
+  - *Would You Rather?* — Vote on thought experiments with community vote ratios.
+  - *Guess the Year* — Place iconic discoveries and historical milestones in time.
+- **Daily Quizzes:** 4 themed 5-question quizzes with immediate explanations and scorecard rankings.
+- **Personal Notebook & Streaks:** Track daily visits, bookmark favorite facts, and tally curiosity score locally (zero login required, 100% privacy-friendly via browser `localStorage`).
+- **Joyful Cat Companions:**
+  - *Mimi the Floating Curiosity Cat* — Click for interactive petting, heart sparkles, and daily curiosity musings.
+  - *Peeking, Sleeping, Batting & Scholar Cats* perched throughout the application.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router, Static HTML Export)
+- **Library:** React 19, TypeScript
+- **Styling:** Tailwind CSS 4, Custom typography (Fraunces serif & Plus Jakarta Sans)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Hosting:** GitHub Pages via GitHub Actions
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 20+
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/PranjaliGhode8/UhKnowNothin.git
+cd UhKnowNothin
+npm install
+```
+
+### Running Locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3005](http://localhost:3005) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Building for Production / GitHub Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+The static website output will be generated inside the `out/` directory.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📦 Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project deploys automatically to **GitHub Pages** on every push to the `main` branch via `.github/workflows/deploy.yml`.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License © 2026 UhKnowNothin
